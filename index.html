@@ -1,7 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <script src="https://cdn.tailwindcss.com"></script>
@@ -35,9 +34,10 @@
     <title>Home - Paws & Pose | Pet Photography Studio</title>
     <link rel="icon" type="image/svg+xml" href="favicon.svg">
 </head>
-<body class="bg-white dark:bg-neutral-900 text-gray-900 dark:text-gray-100 transition-colors pt-20">
+<body class="bg-white dark:bg-neutral-900 text-gray-900 dark:text-gray-100 transition-colors pt-20 overflow-x-hidden w-full max-w-full">
     
-    <header class="fixed w-full top-0 z-50 bg-white/90 dark:bg-neutral-900/90 backdrop-blur-md border-b border-gray-100 dark:border-neutral-800 transition-colors">
+    <!-- Header Navigation -->
+    <header class="fixed w-full top-0 z-50 bg-white/95 dark:bg-neutral-900/95 backdrop-blur-md border-b border-gray-100 dark:border-neutral-800 transition-colors">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="flex justify-between h-20 items-center">
                 <div class="flex-shrink-0 flex items-center">
@@ -47,20 +47,20 @@
                     </a>
                 </div>
                 <nav class="hidden lg:flex gap-x-8">
-                    <a href="index.html" class="text-gray-600 dark:text-gray-300 hover:text-studio-500 dark:hover:text-studio-400 font-medium transition-colors">Home</a>
+                    <a href="index.html" class="text-studio-600 dark:text-studio-400 font-bold transition-colors">Home</a>
                     <a href="home-2.html" class="text-gray-600 dark:text-gray-300 hover:text-studio-500 dark:hover:text-studio-400 font-medium transition-colors">Home 2</a>
                     <a href="about.html" class="text-gray-600 dark:text-gray-300 hover:text-studio-500 dark:hover:text-studio-400 font-medium">About</a>
                     <a href="blog.html" class="text-gray-600 dark:text-gray-300 hover:text-studio-500 dark:hover:text-studio-400 font-medium">Blog</a>
                     <a href="contact.html" class="text-gray-600 dark:text-gray-300 hover:text-studio-500 dark:hover:text-studio-400 font-medium">Contact</a>
                     <a href="dashboard.html" class="text-gray-600 dark:text-gray-300 hover:text-studio-500 dark:hover:text-studio-400 font-medium">Dashboard</a>
                 </nav>
-                <div class="hidden lg:flex items-center gap-x-4">
-                    <button class="theme-toggle w-10 h-10 flex items-center justify-center text-gray-500 dark:text-gray-400 hover:text-studio-500 bg-white dark:bg-neutral-900 border border-gray-200 dark:border-neutral-700 shadow-sm hover:border-studio-300 dark:hover:border-studio-700 rounded-full transition-all focus:outline-none">
+                <div class="hidden lg:flex items-center gap-x-3">
+                    <button class="theme-toggle w-10 h-10 flex items-center justify-center text-gray-500 dark:text-gray-400 hover:text-studio-500 bg-white dark:bg-neutral-900 border border-gray-200 dark:border-neutral-700 shadow-sm hover:border-studio-300 dark:hover:border-studio-700 rounded-full transition-all focus:outline-none" title="Toggle Theme">
                         <i class="fas fa-moon text-lg dark:hidden"></i>
                         <i class="fas fa-sun text-lg hidden dark:block"></i>
                     </button>
-                    <button class="rtl-toggle w-auto h-10 px-4 gap-x-2 flex items-center justify-center text-gray-500 dark:text-gray-400 hover:text-studio-500 bg-white dark:bg-neutral-900 border border-gray-200 dark:border-neutral-700 shadow-sm hover:border-studio-300 dark:hover:border-studio-700 rounded-full font-bold text-xs transition-all focus:outline-none">RTL</button>
-                    <a href="signup.html" class="bg-studio-600 hover:bg-studio-700 text-white px-5 py-2.5 rounded-full font-medium transition-colors whitespace-nowrap">Sign Up</a>
+                    <button class="rtl-toggle w-auto h-10 px-4 gap-x-2 flex items-center justify-center text-gray-500 dark:text-gray-400 hover:text-studio-500 bg-white dark:bg-neutral-900 border border-gray-200 dark:border-neutral-700 shadow-sm hover:border-studio-300 dark:hover:border-studio-700 rounded-full font-bold text-xs transition-all focus:outline-none" title="Toggle RTL">RTL</button>
+                    <a href="contact.html" class="bg-studio-600 hover:bg-studio-700 text-white px-5 py-2.5 rounded-full font-semibold transition-colors whitespace-nowrap shadow-sm hover:shadow text-sm">Enquire Now</a>
                 </div>
                 <div class="lg:hidden flex items-center">
                     <button id="mobile-menu-btn" class="text-gray-600 dark:text-gray-300 hover:text-studio-500 focus:outline-none">
@@ -72,249 +72,1103 @@
         <!-- Mobile Menu -->
         <div id="mobile-menu" class="hidden lg:hidden bg-white dark:bg-neutral-900 border-b border-gray-100 dark:border-neutral-800">
             <div class="px-4 pt-2 pb-6 space-y-1">
-                <a href="index.html" class="block px-3 py-2 text-base font-medium text-gray-700 dark:text-gray-200 hover:bg-studio-50 hover:text-studio-600 dark:hover:bg-neutral-800 rounded-md">Home</a>
+                <a href="index.html" class="block px-3 py-2 text-base font-medium bg-studio-50 text-studio-600 dark:bg-neutral-800 dark:text-studio-400 rounded-md">Home</a>
                 <a href="home-2.html" class="block px-3 py-2 text-base font-medium text-gray-700 dark:text-gray-200 hover:bg-studio-50 hover:text-studio-600 dark:hover:bg-neutral-800 rounded-md">Home 2</a>
-                
-                    
                 <a href="about.html" class="block px-3 py-2 text-base font-medium text-gray-700 dark:text-gray-200 hover:bg-studio-50 hover:text-studio-600 dark:hover:bg-neutral-800 rounded-md">About</a>
                 <a href="blog.html" class="block px-3 py-2 text-base font-medium text-gray-700 dark:text-gray-200 hover:bg-studio-50 hover:text-studio-600 dark:hover:bg-neutral-800 rounded-md">Blog</a>
-                    <a href="contact.html" class="block px-3 py-2 text-base font-medium text-gray-700 dark:text-gray-200 hover:bg-studio-50 hover:text-studio-600 dark:hover:bg-neutral-800 rounded-md">Contact</a>
-                    <a href="dashboard.html" class="block px-3 py-2 text-base font-medium text-gray-700 dark:text-gray-200 hover:bg-studio-50 hover:text-studio-600 dark:hover:bg-neutral-800 rounded-md">Dashboard</a>
+                <a href="contact.html" class="block px-3 py-2 text-base font-medium text-gray-700 dark:text-gray-200 hover:bg-studio-50 hover:text-studio-600 dark:hover:bg-neutral-800 rounded-md">Contact</a>
+                <a href="dashboard.html" class="block px-3 py-2 text-base font-medium text-gray-700 dark:text-gray-200 hover:bg-studio-50 hover:text-studio-600 dark:hover:bg-neutral-800 rounded-md">Dashboard</a>
+                
+                <!-- Mobile CTAs -->
                 <div class="border-t border-gray-100 dark:border-neutral-800 pt-4 pb-2">
-                    <a href="signup.html" class="block px-3 py-2 text-base font-medium text-studio-600 dark:text-studio-400 hover:bg-studio-50 rounded-md">Sign Up</a>
+                    <a href="contact.html" class="block w-full py-3.5 text-center text-sm font-bold bg-studio-600 hover:bg-studio-700 text-white rounded-full shadow-sm transition-colors">Enquire Now</a>
                 </div>
-                <div class="flex gap-x-4 px-3 py-2">
-                    <button class="theme-toggle w-auto h-10 px-4 gap-x-2 flex items-center justify-center text-gray-500 dark:text-gray-400 hover:text-studio-500 bg-white dark:bg-neutral-900 border border-gray-200 dark:border-neutral-700 shadow-sm hover:border-studio-300 dark:hover:border-studio-700 rounded-full transition-all focus:outline-none"><i class="fas fa-adjust"></i> Theme</button>
+
+                <div class="flex gap-x-4 px-3 py-2 pt-3 border-t border-gray-100 dark:border-neutral-800">
+                    <button class="theme-toggle w-auto h-10 px-4 gap-x-2 flex items-center justify-center text-gray-500 dark:text-gray-400 hover:text-studio-500 bg-white dark:bg-neutral-900 border border-gray-200 dark:border-neutral-700 shadow-sm hover:border-studio-300 dark:hover:border-studio-700 rounded-full transition-all focus:outline-none text-xs"><i class="fas fa-adjust"></i> Theme</button>
                     <button class="rtl-toggle w-auto h-10 px-4 gap-x-2 flex items-center justify-center text-gray-500 dark:text-gray-400 hover:text-studio-500 bg-white dark:bg-neutral-900 border border-gray-200 dark:border-neutral-700 shadow-sm hover:border-studio-300 dark:hover:border-studio-700 rounded-full font-bold text-xs transition-all focus:outline-none"><i class="fas fa-exchange-alt"></i> RTL</button>
                 </div>
             </div>
         </div>
     </header>
 
-    
     <main>
-        <!-- Hero Section -->
-        <section class="relative min-h-[90vh] flex items-center justify-center bg-studio-50 dark:bg-neutral-800 overflow-hidden">
+        <!-- Hero Section with Rich Photography Backdrop and Primary CTAs -->
+        <section class="relative min-h-[92vh] flex items-center justify-center bg-neutral-950 overflow-hidden">
             <div class="absolute inset-0">
-                <img src="https://images.unsplash.com/photo-1548199973-03cce0bbc87b?ixlib=rb-4.0.3&auto=format&fit=crop&w=2000&q=80" alt="Two dogs running happily" class="w-full h-full object-cover opacity-90 dark:opacity-50">
-                <div class="absolute inset-0 bg-gradient-to-r from-white/90 dark:from-neutral-900/90 to-transparent"></div>
+                <img src="https://images.unsplash.com/photo-1548199973-03cce0bbc87b?ixlib=rb-4.0.3&auto=format&fit=crop&w=2000&q=80" alt="Two dogs running joyfully outdoors" class="w-full h-full object-cover opacity-60 dark:opacity-40">
+                <div class="absolute inset-0 bg-gradient-to-r from-neutral-950/95 via-neutral-900/80 to-transparent"></div>
+                <div class="absolute inset-0 bg-gradient-to-t from-neutral-950 via-transparent to-neutral-950/40"></div>
             </div>
-            <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full">
-                <div class="max-w-2xl">
-                    <span class="text-studio-600 dark:text-studio-400 font-semibold tracking-wider uppercase text-sm mb-4 block">Premium Pet Photography</span>
-                    <h1 class="text-5xl md:text-7xl font-bold mb-6 text-neutral-900 dark:text-white leading-tight">Capturing the <span class="text-studio-600 dark:text-studio-400">Soul</span> of Your Best Friend</h1>
-                    <p class="text-lg md:text-xl text-neutral-700 dark:text-gray-300 mb-10 leading-relaxed">Professional studio and on-location photography that celebrates the unique personality and unconditional love of your pets.</p>
-                    <div class="flex flex-col sm:flex-row space-y-4 sm:space-y-0 sm:gap-x-4">
-                    <a href="dashboard.html" class="bg-studio-600 hover:bg-studio-700 text-white px-8 py-4 rounded-full font-semibold text-center transition-all shadow-lg shadow-studio-500/30 whitespace-nowrap">Book a Session</a>
-                        <a href="#gallery" class="bg-white dark:bg-neutral-800 hover:bg-gray-50 dark:hover:bg-neutral-700 text-neutral-900 dark:text-white border border-gray-200 dark:border-neutral-700 px-8 py-4 rounded-full font-semibold text-center transition-all shadow-sm">View Gallery</a>
+            
+            <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full py-20">
+                <div class="max-w-3xl">
+                    <div class="inline-flex items-center gap-2 px-3 sm:px-4 py-2 rounded-full bg-studio-500/20 border border-studio-500/40 text-studio-300 backdrop-blur-md mb-6 max-w-full">
+                        <i class="fas fa-certificate text-studio-400 shrink-0"></i>
+                        <span class="text-[11px] sm:text-sm font-semibold tracking-wider uppercase truncate">Fear-Free Certified Pet Photography Studio</span>
+                    </div>
+
+                    <h1 class="text-4xl sm:text-6xl md:text-7xl font-bold mb-6 text-white leading-tight break-words">
+                        Capturing the <span class="text-studio-400 underline decoration-studio-500/60 decoration-wavy">Soul & Spirit</span> of Your Best Friend
+                    </h1>
+
+                    <p class="text-base sm:text-lg md:text-xl text-gray-200 mb-8 sm:mb-10 leading-relaxed max-w-2xl">
+                        Award-winning studio portraits and golden hour outdoor adventures that honor your pet's personality, playful spirit, and unconditional love.
+                    </p>
+
+                    <!-- Core Call-to-Action Group -->
+                    <div class="flex flex-col sm:flex-row flex-wrap gap-3.5 items-stretch sm:items-center mb-8">
+                        <!-- CTA 1: Book a Session -->
+                        <a href="dashboard.html" class="w-full sm:w-auto h-14 px-7 py-3.5 bg-studio-600 hover:bg-studio-500 text-white rounded-full font-bold text-center text-sm transition-all shadow-xl shadow-studio-600/30 hover:shadow-studio-600/50 hover:-translate-y-0.5 flex items-center justify-center">
+                            <i class="fas fa-calendar-check mr-2.5 rtl:ml-2.5 rtl:mr-0 text-base"></i>Book a Session
+                        </a>
+                        <!-- CTA 2: View Portfolio -->
+                        <a href="#portfolio" class="w-full sm:w-auto h-14 px-6 py-3.5 bg-white/15 hover:bg-white/25 text-white border border-white/30 rounded-full font-semibold text-center text-sm transition-all backdrop-blur-md hover:-translate-y-0.5 flex items-center justify-center">
+                            <i class="fas fa-images mr-2.5 rtl:ml-2.5 rtl:mr-0 text-studio-300"></i>View Portfolio
+                        </a>
+                        <!-- CTA 3: Explore Packages -->
+                        <a href="#packages" class="w-full sm:w-auto h-14 px-6 py-3.5 bg-neutral-900/80 hover:bg-neutral-900 text-white border border-studio-500/60 rounded-full font-semibold text-center text-sm transition-all backdrop-blur-md hover:-translate-y-0.5 flex items-center justify-center">
+                            <i class="fas fa-tags mr-2.5 rtl:ml-2.5 rtl:mr-0 text-studio-400"></i>Explore Packages
+                        </a>
+                        <!-- CTA 4: Enquire Now -->
+                        <a href="contact.html" class="w-full sm:w-auto h-14 px-6 py-3.5 bg-white/10 hover:bg-white/20 text-studio-200 hover:text-white border border-white/20 rounded-full font-semibold text-center text-sm transition-all backdrop-blur-md hover:-translate-y-0.5 flex items-center justify-center">
+                            <i class="fas fa-comment-dots mr-2.5 rtl:ml-2.5 rtl:mr-0 text-studio-400"></i>Enquire Now
+                        </a>
+                    </div>
+
+                    <div class="flex flex-wrap items-center gap-2 sm:gap-3 text-xs text-gray-300 mb-10">
+                        <span class="flex items-center"><i class="fas fa-check text-studio-400 mr-1.5 rtl:ml-1.5 rtl:mr-0"></i> Quick 2-hour response</span>
+                        <span class="text-gray-500 hidden sm:inline">•</span>
+                        <span class="flex items-center"><i class="fas fa-check text-studio-400 mr-1.5 rtl:ml-1.5 rtl:mr-0"></i> Free styling consultation</span>
+                        <span class="text-gray-500 hidden sm:inline">•</span>
+                        <span class="flex items-center"><i class="fas fa-check text-studio-400 mr-1.5 rtl:ml-1.5 rtl:mr-0"></i> 100% Happiness guarantee</span>
+                    </div>
+
+                    <!-- Trust Stats Bar -->
+                    <div class="grid grid-cols-2 sm:grid-cols-4 gap-6 pt-8 border-t border-white/10">
+                        <div>
+                            <div class="text-3xl font-extrabold text-white">500+</div>
+                            <div class="text-xs text-gray-300 uppercase tracking-wider mt-1">Pet Sessions</div>
+                        </div>
+                        <div>
+                            <div class="text-3xl font-extrabold text-studio-400">4.9 / 5</div>
+                            <div class="text-xs text-gray-300 uppercase tracking-wider mt-1">350+ Reviews</div>
+                        </div>
+                        <div>
+                            <div class="text-3xl font-extrabold text-white">100%</div>
+                            <div class="text-xs text-gray-300 uppercase tracking-wider mt-1">Patience Guaranteed</div>
+                        </div>
+                        <div>
+                            <div class="text-3xl font-extrabold text-studio-400">12</div>
+                            <div class="text-xs text-gray-300 uppercase tracking-wider mt-1">Fine Art Awards</div>
+                        </div>
                     </div>
                 </div>
             </div>
         </section>
 
-        <!-- Featured Gallery -->
-        <section id="gallery" class="py-24 bg-white dark:bg-neutral-900">
-            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-                <div class="text-center mb-16">
-                    <h2 class="text-4xl font-bold mb-4">Featured Portraits</h2>
-                    <p class="text-gray-600 dark:text-gray-400 max-w-2xl mx-auto">A glimpse into our recent studio sessions and outdoor adventures.</p>
-                </div>
-                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-                    <div class="group relative rounded-3xl overflow-hidden aspect-[4/5] shadow-xl">
-                        <img src="https://images.unsplash.com/photo-1583511655857-d19b40a7a54e?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Dog portrait" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105">
-                        <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-black/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-8">
-                            <h3 class="text-white text-2xl font-semibold mb-2">Max & Bella</h3>
-                            <p class="text-gray-300">Studio Session</p>
-                        </div>
-                    </div>
-                    <div class="group relative rounded-3xl overflow-hidden aspect-[4/5] shadow-xl">
-                        <img src="https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Cat portrait" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105">
-                        <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-black/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-8">
-                            <h3 class="text-white text-2xl font-semibold mb-2">Luna</h3>
-                            <p class="text-gray-300">Fine Art Portrait</p>
-                        </div>
-                    </div>
-                    <div class="group relative rounded-3xl overflow-hidden aspect-[4/5] shadow-xl md:col-span-2 md:w-[calc(50%-1rem)] md:mx-auto lg:col-span-1 lg:w-full lg:mx-0">
-                        <img src="https://images.unsplash.com/photo-1583337130417-3346a1be7dee?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Puppy outdoors" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105">
-                        <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-black/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-8">
-                            <h3 class="text-white text-2xl font-semibold mb-2">Cooper</h3>
-                            <p class="text-gray-300">Outdoor Adventure</p>
-                        </div>
+        <!-- SECTION 1: Pet Photography Services -->
+        <section id="services" class="py-24 relative overflow-hidden bg-gradient-to-b from-studio-50/60 via-white to-studio-50/30 dark:from-neutral-900 dark:via-neutral-850 dark:to-neutral-900">
+            <!-- Decorative Photography Background Texture -->
+            <div class="absolute inset-0 opacity-5 dark:opacity-10 pointer-events-none bg-[radial-gradient(#c27b60_1px,transparent_1px)] [background-size:24px_24px]"></div>
+            
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+                <div class="text-center max-w-3xl mx-auto mb-16">
+                    <span class="text-studio-600 dark:text-studio-400 font-semibold tracking-wider uppercase text-sm mb-3 block">Specialized Offerings</span>
+                    <h2 class="text-4xl md:text-5xl font-bold mb-4 tracking-tight">Pet Photography Services</h2>
+                    <p class="text-gray-600 dark:text-gray-400 text-lg mb-6">Every companion is unique. We provide tailored photographic experiences designed to capture their authentic character in comfort.</p>
+                    
+                    <div class="inline-flex flex-wrap items-center justify-center gap-3">
+                        <a href="#packages" class="inline-flex items-center text-xs font-bold text-studio-600 dark:text-studio-300 bg-studio-100 dark:bg-studio-900/40 px-4 py-2 rounded-full hover:bg-studio-200 transition-colors">
+                            <i class="fas fa-tags mr-1.5 rtl:ml-1.5 rtl:mr-0"></i> Explore Packages & Pricing
+                        </a>
+                        <a href="contact.html" class="inline-flex items-center text-xs font-bold text-gray-700 dark:text-gray-300 bg-white dark:bg-neutral-800 border border-gray-200 dark:border-neutral-700 px-4 py-2 rounded-full hover:border-studio-400 transition-colors shadow-sm">
+                            <i class="fas fa-comment-dots mr-1.5 rtl:ml-1.5 rtl:mr-0 text-studio-500"></i> Enquire Now About Custom Shoots
+                        </a>
                     </div>
                 </div>
-                
-                <div class="mt-16 text-center">
-                    <a href="dashboard.html" class="inline-flex items-center px-8 py-4 text-lg font-medium rounded-full text-white bg-studio-600 hover:bg-studio-700 shadow-lg hover:shadow-xl transition-all duration-300 transform hover:-translate-y-1 whitespace-nowrap">
-                        View All Galleries
-                        <i class="fas fa-arrow-right ml-3 rtl:mr-3 rtl:ml-0"></i>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 items-stretch">
+                    <!-- Service 1: Studio Fine Art -->
+                    <div class="group bg-white dark:bg-neutral-800/90 rounded-3xl overflow-hidden shadow-lg border border-gray-100 dark:border-neutral-700/80 hover:shadow-2xl hover:-translate-y-1.5 transition-all duration-300 flex flex-col h-full">
+                        <div class="relative h-60 overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1583511655857-d19b40a7a54e?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Studio Fine Art Dog Portrait" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+                            <div class="absolute top-4 left-4 rtl:right-4 rtl:left-auto bg-neutral-900/80 backdrop-blur-md text-white text-xs font-semibold px-3 py-1 rounded-full">
+                                Studio Session
+                            </div>
+                            <div class="absolute bottom-4 right-4 rtl:left-4 rtl:right-auto bg-studio-600 text-white text-xs font-bold px-3 py-1 rounded-full shadow">
+                                From $199
+                            </div>
+                        </div>
+                        <div class="p-8 flex flex-col flex-1 justify-between">
+                            <div class="flex-1 flex flex-col">
+                                <h3 class="text-2xl font-bold mb-3 group-hover:text-studio-600 dark:group-hover:text-studio-400 transition-colors md:min-h-[4rem] flex items-start">Studio Fine Art Portraits</h3>
+                                <p class="text-gray-600 dark:text-gray-300 text-sm leading-relaxed mb-6 md:min-h-[4.75rem]">
+                                    Controlled studio lighting, seamless luxury backdrops, and timeless chiaroscuro styling that transforms your companion into an exquisite piece of gallery art.
+                                </p>
+                                <ul class="space-y-2.5 text-xs text-gray-600 dark:text-gray-400 mb-8 mt-auto">
+                                    <li class="flex items-center"><i class="fas fa-check text-studio-500 mr-2.5 rtl:ml-2.5 rtl:mr-0"></i> 4 Designer Backdrop Color Choices</li>
+                                    <li class="flex items-center"><i class="fas fa-check text-studio-500 mr-2.5 rtl:ml-2.5 rtl:mr-0"></i> Calm, Distraction-Free Setting</li>
+                                    <li class="flex items-center"><i class="fas fa-check text-studio-500 mr-2.5 rtl:ml-2.5 rtl:mr-0"></i> Master Level Hand-Retouching</li>
+                                </ul>
+                            </div>
+                            <div class="flex gap-2 mt-auto pt-2">
+                                <a href="dashboard.html" class="flex-1 py-3 bg-studio-600 hover:bg-studio-700 text-white text-xs font-bold text-center rounded-xl transition-all shadow-sm">
+                                    Book a Session
+                                </a>
+                                <a href="contact.html" class="py-3 px-4 bg-gray-50 dark:bg-neutral-700 text-gray-700 dark:text-gray-200 hover:text-studio-600 text-xs font-bold text-center rounded-xl transition-all border border-gray-200 dark:border-neutral-600" title="Enquire about Studio Sessions">
+                                    Enquire Now
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Service 2: Outdoor Action & Golden Hour -->
+                    <div class="group bg-white dark:bg-neutral-800/90 rounded-3xl overflow-hidden shadow-lg border border-gray-100 dark:border-neutral-700/80 hover:shadow-2xl hover:-translate-y-1.5 transition-all duration-300 flex flex-col h-full">
+                        <div class="relative h-60 overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1552053831-71594a27632d?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Golden Retriever Running Outdoors" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+                            <div class="absolute top-4 left-4 rtl:right-4 rtl:left-auto bg-neutral-900/80 backdrop-blur-md text-white text-xs font-semibold px-3 py-1 rounded-full">
+                                On-Location
+                            </div>
+                            <div class="absolute bottom-4 right-4 rtl:left-4 rtl:right-auto bg-studio-600 text-white text-xs font-bold px-3 py-1 rounded-full shadow">
+                                From $349
+                            </div>
+                        </div>
+                        <div class="p-8 flex flex-col flex-1 justify-between">
+                            <div class="flex-1 flex flex-col">
+                                <h3 class="text-2xl font-bold mb-3 group-hover:text-studio-600 dark:group-hover:text-studio-400 transition-colors md:min-h-[4rem] flex items-start">Golden Hour Outdoor Adventure</h3>
+                                <p class="text-gray-600 dark:text-gray-300 text-sm leading-relaxed mb-6 md:min-h-[4.75rem]">
+                                    Dynamic outdoor sessions capturing bounding leaps, fetch sprints, and untamed joy in sunlit meadows, forest trails, or coastal shorelines.
+                                </p>
+                                <ul class="space-y-2.5 text-xs text-gray-600 dark:text-gray-400 mb-8 mt-auto">
+                                    <li class="flex items-center"><i class="fas fa-check text-studio-500 mr-2.5 rtl:ml-2.5 rtl:mr-0"></i> High-Speed 1/4000s Action Freeze</li>
+                                    <li class="flex items-center"><i class="fas fa-check text-studio-500 mr-2.5 rtl:ml-2.5 rtl:mr-0"></i> Natural Sunset & Sunrise Light</li>
+                                    <li class="flex items-center"><i class="fas fa-check text-studio-500 mr-2.5 rtl:ml-2.5 rtl:mr-0"></i> Ideal for Energetic Dogs</li>
+                                </ul>
+                            </div>
+                            <div class="flex gap-2 mt-auto pt-2">
+                                <a href="dashboard.html" class="flex-1 py-3 bg-studio-600 hover:bg-studio-700 text-white text-xs font-bold text-center rounded-xl transition-all shadow-sm">
+                                    Book a Session
+                                </a>
+                                <a href="contact.html" class="py-3 px-4 bg-gray-50 dark:bg-neutral-700 text-gray-700 dark:text-gray-200 hover:text-studio-600 text-xs font-bold text-center rounded-xl transition-all border border-gray-200 dark:border-neutral-600" title="Enquire about Outdoor Adventures">
+                                    Enquire Now
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Service 3: Puppy & Kitten Milestones -->
+                    <div class="group bg-white dark:bg-neutral-800/90 rounded-3xl overflow-hidden shadow-lg border border-gray-100 dark:border-neutral-700/80 hover:shadow-2xl hover:-translate-y-1.5 transition-all duration-300 flex flex-col h-full">
+                        <div class="relative h-60 overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1583337130417-3346a1be7dee?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Cute puppy outdoors" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+                            <div class="absolute top-4 left-4 rtl:right-4 rtl:left-auto bg-neutral-900/80 backdrop-blur-md text-white text-xs font-semibold px-3 py-1 rounded-full">
+                                Growth Milestone
+                            </div>
+                            <div class="absolute bottom-4 right-4 rtl:left-4 rtl:right-auto bg-studio-600 text-white text-xs font-bold px-3 py-1 rounded-full shadow">
+                                From $279
+                            </div>
+                        </div>
+                        <div class="p-8 flex flex-col flex-1 justify-between">
+                            <div class="flex-1 flex flex-col">
+                                <h3 class="text-2xl font-bold mb-3 group-hover:text-studio-600 dark:group-hover:text-studio-400 transition-colors md:min-h-[4rem] flex items-start">Puppy & Kitten Milestones</h3>
+                                <p class="text-gray-600 dark:text-gray-300 text-sm leading-relaxed mb-6 md:min-h-[4.75rem]">
+                                    They grow up in the blink of an eye. Preserve clumsy puppy paws, curious kitten eyes, and heartwarming growth stages before they become full-grown.
+                                </p>
+                                <ul class="space-y-2.5 text-xs text-gray-600 dark:text-gray-400 mb-8 mt-auto">
+                                    <li class="flex items-center"><i class="fas fa-check text-studio-500 mr-2.5 rtl:ml-2.5 rtl:mr-0"></i> Ultra-Gentle, Slow-Paced Sessions</li>
+                                    <li class="flex items-center"><i class="fas fa-check text-studio-500 mr-2.5 rtl:ml-2.5 rtl:mr-0"></i> Multi-Stage Growth Package Option</li>
+                                    <li class="flex items-center"><i class="fas fa-check text-studio-500 mr-2.5 rtl:ml-2.5 rtl:mr-0"></i> Sanitized & Temperature Regulated</li>
+                                </ul>
+                            </div>
+                            <div class="flex gap-2 mt-auto pt-2">
+                                <a href="dashboard.html" class="flex-1 py-3 bg-studio-600 hover:bg-studio-700 text-white text-xs font-bold text-center rounded-xl transition-all shadow-sm">
+                                    Book a Session
+                                </a>
+                                <a href="contact.html" class="py-3 px-4 bg-gray-50 dark:bg-neutral-700 text-gray-700 dark:text-gray-200 hover:text-studio-600 text-xs font-bold text-center rounded-xl transition-all border border-gray-200 dark:border-neutral-600" title="Enquire about Milestone Sessions">
+                                    Enquire Now
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Service 4: Family & Pet Lifestyle Bond -->
+                    <div class="group bg-white dark:bg-neutral-800/90 rounded-3xl overflow-hidden shadow-lg border border-gray-100 dark:border-neutral-700/80 hover:shadow-2xl hover:-translate-y-1.5 transition-all duration-300 flex flex-col h-full">
+                        <div class="relative h-60 overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1501820488136-72669149e0d4?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Family embracing pet dog" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+                            <div class="absolute top-4 left-4 rtl:right-4 rtl:left-auto bg-neutral-900/80 backdrop-blur-md text-white text-xs font-semibold px-3 py-1 rounded-full">
+                                Pet & Family
+                            </div>
+                            <div class="absolute bottom-4 right-4 rtl:left-4 rtl:right-auto bg-studio-600 text-white text-xs font-bold px-3 py-1 rounded-full shadow">
+                                From $399
+                            </div>
+                        </div>
+                        <div class="p-8 flex flex-col flex-1 justify-between">
+                            <div class="flex-1 flex flex-col">
+                                <h3 class="text-2xl font-bold mb-3 group-hover:text-studio-600 dark:group-hover:text-studio-400 transition-colors md:min-h-[4rem] flex items-start">Pet & Family Lifestyle Bond</h3>
+                                <p class="text-gray-600 dark:text-gray-300 text-sm leading-relaxed mb-6 md:min-h-[4.75rem]">
+                                    Celebrating the bond that unites your household. Organic, heartfelt interaction between you and your pet with candid giggles, hugs, and warm affection.
+                                </p>
+                                <ul class="space-y-2.5 text-xs text-gray-600 dark:text-gray-400 mb-8 mt-auto">
+                                    <li class="flex items-center"><i class="fas fa-check text-studio-500 mr-2.5 rtl:ml-2.5 rtl:mr-0"></i> Up to 6 Family Members Included</li>
+                                    <li class="flex items-center"><i class="fas fa-check text-studio-500 mr-2.5 rtl:ml-2.5 rtl:mr-0"></i> Styling & Wardrobe Color Guide</li>
+                                    <li class="flex items-center"><i class="fas fa-check text-studio-500 mr-2.5 rtl:ml-2.5 rtl:mr-0"></i> In-Studio or In-Home Lifestyle</li>
+                                </ul>
+                            </div>
+                            <div class="flex gap-2 mt-auto pt-2">
+                                <a href="dashboard.html" class="flex-1 py-3 bg-studio-600 hover:bg-studio-700 text-white text-xs font-bold text-center rounded-xl transition-all shadow-sm">
+                                    Book a Session
+                                </a>
+                                <a href="contact.html" class="py-3 px-4 bg-gray-50 dark:bg-neutral-700 text-gray-700 dark:text-gray-200 hover:text-studio-600 text-xs font-bold text-center rounded-xl transition-all border border-gray-200 dark:border-neutral-600" title="Enquire about Family Sessions">
+                                    Enquire Now
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Service 5: Regal Feline Fine Art -->
+                    <div class="group bg-white dark:bg-neutral-800/90 rounded-3xl overflow-hidden shadow-lg border border-gray-100 dark:border-neutral-700/80 hover:shadow-2xl hover:-translate-y-1.5 transition-all duration-300 flex flex-col h-full">
+                        <div class="relative h-60 overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Regal cat portrait" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+                            <div class="absolute top-4 left-4 rtl:right-4 rtl:left-auto bg-neutral-900/80 backdrop-blur-md text-white text-xs font-semibold px-3 py-1 rounded-full">
+                                Feline Specialist
+                            </div>
+                            <div class="absolute bottom-4 right-4 rtl:left-4 rtl:right-auto bg-studio-600 text-white text-xs font-bold px-3 py-1 rounded-full shadow">
+                                From $249
+                            </div>
+                        </div>
+                        <div class="p-8 flex flex-col flex-1 justify-between">
+                            <div class="flex-1 flex flex-col">
+                                <h3 class="text-2xl font-bold mb-3 group-hover:text-studio-600 dark:group-hover:text-studio-400 transition-colors md:min-h-[4rem] flex items-start">Fine Art Feline Portraits</h3>
+                                <p class="text-gray-600 dark:text-gray-300 text-sm leading-relaxed mb-6 md:min-h-[4.75rem]">
+                                    Cats operate on their own rules. We use whispering techniques, silent light strobes, organic catnip, and patience to capture mesmerizing feline elegance.
+                                </p>
+                                <ul class="space-y-2.5 text-xs text-gray-600 dark:text-gray-400 mb-8 mt-auto">
+                                    <li class="flex items-center"><i class="fas fa-check text-studio-500 mr-2.5 rtl:ml-2.5 rtl:mr-0"></i> Silent Shutter & Non-Blinding Lights</li>
+                                    <li class="flex items-center"><i class="fas fa-check text-studio-500 mr-2.5 rtl:ml-2.5 rtl:mr-0"></i> Safe Enclosed Studio or Mobile In-Home</li>
+                                    <li class="flex items-center"><i class="fas fa-check text-studio-500 mr-2.5 rtl:ml-2.5 rtl:mr-0"></i> Natural Feline Toy Engagement</li>
+                                </ul>
+                            </div>
+                            <div class="flex gap-2 mt-auto pt-2">
+                                <a href="dashboard.html" class="flex-1 py-3 bg-studio-600 hover:bg-studio-700 text-white text-xs font-bold text-center rounded-xl transition-all shadow-sm">
+                                    Book a Session
+                                </a>
+                                <a href="contact.html" class="py-3 px-4 bg-gray-50 dark:bg-neutral-700 text-gray-700 dark:text-gray-200 hover:text-studio-600 text-xs font-bold text-center rounded-xl transition-all border border-gray-200 dark:border-neutral-600" title="Enquire about Feline Sessions">
+                                    Enquire Now
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Service 6: Senior Pet Tribute -->
+                    <div class="group bg-white dark:bg-neutral-800/90 rounded-3xl overflow-hidden shadow-lg border border-gray-100 dark:border-neutral-700/80 hover:shadow-2xl hover:-translate-y-1.5 transition-all duration-300 flex flex-col h-full">
+                        <div class="relative h-60 overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1543466835-00a7907e9de1?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Loving senior dog" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+                            <div class="absolute top-4 left-4 rtl:right-4 rtl:left-auto bg-neutral-900/80 backdrop-blur-md text-white text-xs font-semibold px-3 py-1 rounded-full">
+                                Senior Tribute
+                            </div>
+                            <div class="absolute bottom-4 right-4 rtl:left-4 rtl:right-auto bg-studio-600 text-white text-xs font-bold px-3 py-1 rounded-full shadow">
+                                From $299
+                            </div>
+                        </div>
+                        <div class="p-8 flex flex-col flex-1 justify-between">
+                            <div class="flex-1 flex flex-col">
+                                <h3 class="text-2xl font-bold mb-3 group-hover:text-studio-600 dark:group-hover:text-studio-400 transition-colors md:min-h-[4rem] flex items-start">Senior Pet Tribute Sessions</h3>
+                                <p class="text-gray-600 dark:text-gray-300 text-sm leading-relaxed mb-6 md:min-h-[4.75rem]">
+                                    Compassionate, tender portrait sessions honoring aging companions with graying muzzles, soulful eyes, and the memories that will comfort you for decades.
+                                </p>
+                                <ul class="space-y-2.5 text-xs text-gray-600 dark:text-gray-400 mb-8 mt-auto">
+                                    <li class="flex items-center"><i class="fas fa-check text-studio-500 mr-2.5 rtl:ml-2.5 rtl:mr-0"></i> Orthopedic Beds & Ramp Access</li>
+                                    <li class="flex items-center"><i class="fas fa-check text-studio-500 mr-2.5 rtl:ml-2.5 rtl:mr-0"></i> Gentle, Zero-Strenuous Posing</li>
+                                    <li class="flex items-center"><i class="fas fa-check text-studio-500 mr-2.5 rtl:ml-2.5 rtl:mr-0"></i> Includes Keepsake Linen Folio</li>
+                                </ul>
+                            </div>
+                            <div class="flex gap-2 mt-auto pt-2">
+                                <a href="dashboard.html" class="flex-1 py-3 bg-studio-600 hover:bg-studio-700 text-white text-xs font-bold text-center rounded-xl transition-all shadow-sm">
+                                    Book a Session
+                                </a>
+                                <a href="contact.html" class="py-3 px-4 bg-gray-50 dark:bg-neutral-700 text-gray-700 dark:text-gray-200 hover:text-studio-600 text-xs font-bold text-center rounded-xl transition-all border border-gray-200 dark:border-neutral-600" title="Enquire about Senior Tributes">
+                                    Enquire Now
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Services Bottom Action Card -->
+                <div class="mt-14 p-8 rounded-3xl bg-studio-100/60 dark:bg-neutral-800/80 border border-studio-200/80 dark:border-neutral-700 flex flex-col md:flex-row items-center justify-between gap-6">
+                    <div>
+                        <h4 class="text-xl font-bold text-neutral-900 dark:text-white mb-1">Want to see all inclusions, print sizes, and deliverables?</h4>
+                        <p class="text-gray-600 dark:text-gray-400 text-sm">Compare our collections side-by-side or message us for custom requests.</p>
+                    </div>
+                    <div class="flex flex-wrap gap-3">
+                        <a href="#packages" class="bg-studio-600 hover:bg-studio-700 text-white px-6 py-3 rounded-full text-sm font-bold shadow-sm transition-all whitespace-nowrap">
+                            <i class="fas fa-tags mr-2 rtl:ml-2 rtl:mr-0"></i>Explore Packages
+                        </a>
+                        <a href="contact.html" class="bg-white dark:bg-neutral-900 text-gray-800 dark:text-gray-200 hover:text-studio-600 px-6 py-3 rounded-full text-sm font-bold border border-gray-200 dark:border-neutral-700 transition-all whitespace-nowrap shadow-sm">
+                            <i class="fas fa-envelope mr-2 rtl:ml-2 rtl:mr-0 text-studio-500"></i>Enquire Now
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 2: Studio & Outdoor Sessions (Visual Comparative Showcase with Photo Backgrounds) -->
+        <section id="studio-outdoor" class="py-24 relative bg-neutral-950 text-white overflow-hidden">
+            <!-- Ambient Pet Photo Background with Contrast Layer -->
+            <div class="absolute inset-0 opacity-20 pointer-events-none">
+                <img src="https://images.unsplash.com/photo-1516222338250-863216ce01ea?ixlib=rb-4.0.3&auto=format&fit=crop&w=2000&q=80" alt="Studio background" class="w-full h-full object-cover">
+            </div>
+
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+                <div class="text-center max-w-3xl mx-auto mb-16">
+                    <span class="text-studio-400 font-semibold tracking-wider uppercase text-sm mb-3 block">Choose Your Experience</span>
+                    <h2 class="text-4xl md:text-5xl font-bold mb-4">Studio vs. Outdoor Sessions</h2>
+                    <p class="text-gray-300 text-lg">Two distinct atmospheres tailored to your pet's comfort, energy level, and your aesthetic vision for wall art.</p>
+                </div>
+
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-10">
+                    <!-- Option 1: The Studio Experience -->
+                    <div class="relative rounded-3xl overflow-hidden shadow-2xl border border-white/10 group min-h-[520px] flex flex-col justify-end p-8 sm:p-12">
+                        <img src="https://images.unsplash.com/photo-1541364983171-a8ba01e95cfc?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80" alt="Dog in studio with soft lighting" class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+                        <div class="absolute inset-0 bg-gradient-to-t from-neutral-950 via-neutral-950/80 to-transparent"></div>
+
+                        <div class="relative z-10">
+                            <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-studio-600/90 text-white text-xs font-bold uppercase tracking-wider mb-4">
+                                <i class="fas fa-camera"></i> The Studio Signature
+                            </div>
+                            <h3 class="text-3xl font-bold mb-3 text-white">Classic Fine Art Studio</h3>
+                            <p class="text-gray-200 text-sm sm:text-base mb-6 leading-relaxed">
+                                Intimate, controlled, and distraction-free. Using editorial studio lighting and minimalist hand-painted backdrops, we highlight the fine textures of fur, whisker details, and soulful expressions.
+                            </p>
+                            
+                            <div class="grid grid-cols-2 gap-3 mb-8 text-xs text-gray-300">
+                                <div class="flex items-center"><i class="fas fa-check-circle text-studio-400 mr-2 rtl:ml-2 rtl:mr-0"></i> 100% Climate Controlled</div>
+                                <div class="flex items-center"><i class="fas fa-check-circle text-studio-400 mr-2 rtl:ml-2 rtl:mr-0"></i> Zero Distractions & Leash-Free</div>
+                                <div class="flex items-center"><i class="fas fa-check-circle text-studio-400 mr-2 rtl:ml-2 rtl:mr-0"></i> Seamless Fine Art Backdrops</div>
+                                <div class="flex items-center"><i class="fas fa-check-circle text-studio-400 mr-2 rtl:ml-2 rtl:mr-0"></i> Best for Shy Pets & Cats</div>
+                            </div>
+
+                            <div class="flex flex-wrap gap-3 items-center">
+                                <a href="dashboard.html" class="inline-flex items-center justify-center px-6 py-3.5 rounded-full bg-white text-neutral-900 font-bold hover:bg-studio-100 transition-colors shadow-lg text-sm">
+                                    <i class="fas fa-calendar-check mr-2 rtl:ml-2 rtl:mr-0"></i>Book a Session
+                                </a>
+                                <a href="#packages" class="inline-flex items-center justify-center px-5 py-3.5 rounded-full bg-white/10 hover:bg-white/20 text-white font-semibold transition-colors border border-white/20 text-sm">
+                                    Explore Packages
+                                </a>
+                                <a href="contact.html" class="text-studio-300 hover:text-white text-sm font-semibold px-3 py-2 transition-colors">
+                                    Enquire Now →
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Option 2: The Outdoor Adventure -->
+                    <div class="relative rounded-3xl overflow-hidden shadow-2xl border border-white/10 group min-h-[520px] flex flex-col justify-end p-8 sm:p-12">
+                        <img src="https://images.unsplash.com/photo-1548199973-03cce0bbc87b?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80" alt="Dogs in golden hour field" class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+                        <div class="absolute inset-0 bg-gradient-to-t from-neutral-950 via-neutral-950/80 to-transparent"></div>
+
+                        <div class="relative z-10">
+                            <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-amber-600/90 text-white text-xs font-bold uppercase tracking-wider mb-4">
+                                <i class="fas fa-sun"></i> The Golden Adventure
+                            </div>
+                            <h3 class="text-3xl font-bold mb-3 text-white">Golden Hour Outdoor Adventure</h3>
+                            <p class="text-gray-200 text-sm sm:text-base mb-6 leading-relaxed">
+                                Pure unbounded freedom. Photographed at sunrise or sunset in lush parks, golden fields, or scenic beaches. We freeze full-speed sprints, joyful leaps, and unscripted natural joy in picturesque natural light.
+                            </p>
+                            
+                            <div class="grid grid-cols-2 gap-3 mb-8 text-xs text-gray-300">
+                                <div class="flex items-center"><i class="fas fa-check-circle text-amber-400 mr-2 rtl:ml-2 rtl:mr-0"></i> Dynamic Action Sprints</div>
+                                <div class="flex items-center"><i class="fas fa-check-circle text-amber-400 mr-2 rtl:ml-2 rtl:mr-0"></i> Warm Natural Golden Light</div>
+                                <div class="flex items-center"><i class="fas fa-check-circle text-amber-400 mr-2 rtl:ml-2 rtl:mr-0"></i> Multiple Scenic Backdrops</div>
+                                <div class="flex items-center"><i class="fas fa-check-circle text-amber-400 mr-2 rtl:ml-2 rtl:mr-0"></i> Best for Active Dogs & Families</div>
+                            </div>
+
+                            <div class="flex flex-wrap gap-3 items-center">
+                                <a href="dashboard.html" class="inline-flex items-center justify-center px-6 py-3.5 rounded-full bg-studio-600 text-white font-bold hover:bg-studio-500 transition-colors shadow-lg text-sm">
+                                    <i class="fas fa-calendar-check mr-2 rtl:ml-2 rtl:mr-0"></i>Book a Session
+                                </a>
+                                <a href="#packages" class="inline-flex items-center justify-center px-5 py-3.5 rounded-full bg-white/10 hover:bg-white/20 text-white font-semibold transition-colors border border-white/20 text-sm">
+                                    Explore Packages
+                                </a>
+                                <a href="contact.html" class="text-amber-300 hover:text-white text-sm font-semibold px-3 py-2 transition-colors">
+                                    Enquire Now →
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="mt-12 text-center bg-white/5 border border-white/10 rounded-2xl p-6 backdrop-blur-md max-w-2xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4">
+                    <p class="text-gray-300 text-sm text-left rtl:text-right">
+                        <i class="fas fa-question-circle text-studio-400 mr-2 rtl:ml-2 rtl:mr-0"></i>
+                        Not sure which session is best for your pet? We help you decide based on their personality!
+                    </p>
+                    <a href="contact.html" class="bg-studio-600 hover:bg-studio-500 text-white px-5 py-2.5 rounded-full text-xs font-bold transition-colors whitespace-nowrap">
+                        Enquire Now
                     </a>
                 </div>
             </div>
         </section>
 
-        <!-- Sessions & Packages -->
-        <section class="py-24 bg-studio-50 dark:bg-neutral-800">
+        <!-- SECTION 3: Featured Portfolio (Dynamic Interactive Gallery with Category Filtering) -->
+        <section id="portfolio" class="py-24 bg-white dark:bg-neutral-900 transition-colors">
             <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-                <div class="text-center mb-16">
-                    <h2 class="text-4xl font-bold mb-4">Photography Experiences</h2>
-                    <p class="text-gray-600 dark:text-gray-400 max-w-2xl mx-auto">Tailored sessions to suit every pet's comfort and personality.</p>
+                <div class="text-center max-w-3xl mx-auto mb-12">
+                    <span class="text-studio-600 dark:text-studio-400 font-semibold tracking-wider uppercase text-sm mb-3 block">Visual Excellence</span>
+                    <h2 class="text-4xl md:text-5xl font-bold mb-4 tracking-tight">Featured Portfolio</h2>
+                    <p class="text-gray-600 dark:text-gray-400 text-lg">A curated glimpse into recent studio portraits and outdoor adventures across our four-legged clients.</p>
                 </div>
-                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-                    <div class="bg-white dark:bg-neutral-900 rounded-3xl p-10 shadow-lg border border-gray-100 dark:border-neutral-800 hover:-translate-y-2 transition-transform duration-300 flex flex-col h-full">
-                        <div class="w-16 h-16 bg-studio-100 dark:bg-studio-900/30 rounded-2xl flex items-center justify-center mb-6">
-                            <i class="fas fa-camera-retro text-2xl text-studio-600 dark:text-studio-400"></i>
-                        </div>
-                        <h3 class="text-2xl font-semibold mb-4">The Studio Signature</h3>
-                        <div class="mt-auto w-full">
-                            <p class="text-gray-600 dark:text-gray-400 mb-6">A classic indoor session with controlled lighting and creative backdrops for timeless fine art portraits.</p>
-                            <ul class="space-y-3 mb-8 text-sm text-gray-700 dark:text-gray-300">
-                            <li class="flex items-center"><i class="fas fa-check text-studio-500 mr-3 rtl:ml-3 rtl:mr-0"></i> 1-Hour Studio Time</li>
-                            <li class="flex items-center"><i class="fas fa-check text-studio-500 mr-3 rtl:ml-3 rtl:mr-0"></i> 15 Edited Digital Photos</li>
-                            <li class="flex items-center"><i class="fas fa-check text-studio-500 mr-3 rtl:ml-3 rtl:mr-0"></i> Online Proof Gallery</li>
-                        </ul>
-                    <a href="dashboard.html" class="block w-full py-3 px-4 bg-gray-50 dark:bg-neutral-800 hover:bg-studio-50 text-center font-medium rounded-xl transition-colors text-studio-600 dark:text-studio-400 border border-gray-200 dark:border-neutral-700 whitespace-nowrap">Explore Package</a>
-                        </div>
-                    </div>
-                    <div class="bg-neutral-900 dark:bg-neutral-950 rounded-3xl p-10 shadow-xl border border-neutral-800 relative hover:-translate-y-2 transition-transform duration-300 flex flex-col h-full">
-                        <div class="absolute top-0 right-10 transform -translate-y-1/2">
-                            <span class="bg-studio-500 text-white text-xs font-bold uppercase tracking-wider py-1 px-3 rounded-full">Most Popular</span>
-                        </div>
-                        <div class="w-16 h-16 bg-neutral-800 rounded-2xl flex items-center justify-center mb-6">
-                            <i class="fas fa-tree text-2xl text-studio-400"></i>
-                        </div>
-                        <h3 class="text-2xl font-semibold mb-4 text-white">The Great Outdoors</h3>
-                        <div class="mt-auto w-full">
-                            <p class="text-gray-400 mb-6">On-location photography in a natural setting, perfect for active dogs who love to run and play.</p>
-                            <ul class="space-y-3 mb-8 text-sm text-gray-300">
-                            <li class="flex items-center"><i class="fas fa-check text-studio-400 mr-3 rtl:ml-3 rtl:mr-0"></i> 2-Hour Location Shoot</li>
-                            <li class="flex items-center"><i class="fas fa-check text-studio-400 mr-3 rtl:ml-3 rtl:mr-0"></i> 30 Edited Digital Photos</li>
-                            <li class="flex items-center"><i class="fas fa-check text-studio-400 mr-3 rtl:ml-3 rtl:mr-0"></i> 1 Large Canvas Print</li>
-                        </ul>
-                    <a href="dashboard.html" class="block w-full py-3 px-4 bg-studio-600 hover:bg-studio-700 text-white text-center font-medium rounded-xl transition-colors whitespace-nowrap">Explore Package</a>
+
+                <!-- Category Filter Buttons -->
+                <div class="flex flex-wrap justify-center gap-2 sm:gap-3 mb-12">
+                    <button class="portfolio-filter-btn px-5 py-2.5 rounded-full text-sm font-semibold transition-all bg-studio-600 text-white shadow-md" data-filter="all">All Portraits</button>
+                    <button class="portfolio-filter-btn px-5 py-2.5 rounded-full text-sm font-semibold transition-all bg-gray-100 dark:bg-neutral-800 text-gray-700 dark:text-gray-300 hover:bg-studio-50 dark:hover:bg-neutral-700" data-filter="studio">Studio Fine Art</button>
+                    <button class="portfolio-filter-btn px-5 py-2.5 rounded-full text-sm font-semibold transition-all bg-gray-100 dark:bg-neutral-800 text-gray-700 dark:text-gray-300 hover:bg-studio-50 dark:hover:bg-neutral-700" data-filter="outdoor">Outdoor Action</button>
+                    <button class="portfolio-filter-btn px-5 py-2.5 rounded-full text-sm font-semibold transition-all bg-gray-100 dark:bg-neutral-800 text-gray-700 dark:text-gray-300 hover:bg-studio-50 dark:hover:bg-neutral-700" data-filter="cats">Cats & Feline</button>
+                    <button class="portfolio-filter-btn px-5 py-2.5 rounded-full text-sm font-semibold transition-all bg-gray-100 dark:bg-neutral-800 text-gray-700 dark:text-gray-300 hover:bg-studio-50 dark:hover:bg-neutral-700" data-filter="puppies">Puppies & Kittens</button>
+                </div>
+
+                <!-- Gallery Grid -->
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8" id="portfolio-grid">
+                    <!-- Photo 1: Max & Bella Studio -->
+                    <div class="portfolio-item group relative rounded-3xl overflow-hidden aspect-[4/5] shadow-xl border border-gray-100 dark:border-neutral-800" data-category="studio">
+                        <img src="https://images.unsplash.com/photo-1583511655857-d19b40a7a54e?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Max & Bella Dog Studio Portrait" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/30 to-transparent opacity-90 sm:opacity-0 sm:group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-8">
+                            <span class="text-studio-400 text-xs font-bold uppercase tracking-wider mb-1">Fine Art Studio</span>
+                            <h3 class="text-white text-2xl font-bold mb-1">Max & Bella</h3>
+                            <p class="text-gray-300 text-sm">French Bulldog & Terrier duo in warm terracotta backdrop</p>
                         </div>
                     </div>
-                    <div class="bg-white dark:bg-neutral-900 rounded-3xl p-10 shadow-lg border border-gray-100 dark:border-neutral-800 hover:-translate-y-2 transition-transform duration-300 flex flex-col h-full md:col-span-2 md:w-[calc(50%-1rem)] md:mx-auto lg:col-span-1 lg:w-full lg:mx-0">
-                        <div class="w-16 h-16 bg-studio-100 dark:bg-studio-900/30 rounded-2xl flex items-center justify-center mb-6">
-                            <i class="fas fa-home text-2xl text-studio-600 dark:text-studio-400"></i>
+
+                    <!-- Photo 2: Luna Cat -->
+                    <div class="portfolio-item group relative rounded-3xl overflow-hidden aspect-[4/5] shadow-xl border border-gray-100 dark:border-neutral-800" data-category="cats studio">
+                        <img src="https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Luna Regal Feline" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/30 to-transparent opacity-90 sm:opacity-0 sm:group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-8">
+                            <span class="text-studio-400 text-xs font-bold uppercase tracking-wider mb-1">Feline Fine Art</span>
+                            <h3 class="text-white text-2xl font-bold mb-1">Luna</h3>
+                            <p class="text-gray-300 text-sm">Quiet chiaroscuro study of emerald eyes and velvet fur</p>
                         </div>
-                        <h3 class="text-2xl font-semibold mb-4">The Lifestyle Home</h3>
-                        <div class="mt-auto w-full">
-                            <p class="text-gray-600 dark:text-gray-400 mb-6">Intimate documentary-style photography capturing the special bond in the comfort of your home.</p>
-                            <ul class="space-y-3 mb-8 text-sm text-gray-700 dark:text-gray-300">
-                            <li class="flex items-center"><i class="fas fa-check text-studio-500 mr-3 rtl:ml-3 rtl:mr-0"></i> 1.5-Hour Home Session</li>
-                            <li class="flex items-center"><i class="fas fa-check text-studio-500 mr-3 rtl:ml-3 rtl:mr-0"></i> 20 Edited Digital Photos</li>
-                            <li class="flex items-center"><i class="fas fa-check text-studio-500 mr-3 rtl:ml-3 rtl:mr-0"></i> Family Included</li>
-                        </ul>
-                    <a href="dashboard.html" class="block w-full py-3 px-4 bg-gray-50 dark:bg-neutral-800 hover:bg-studio-50 text-center font-medium rounded-xl transition-colors text-studio-600 dark:text-studio-400 border border-gray-200 dark:border-neutral-700 whitespace-nowrap">Explore Package</a>
+                    </div>
+
+                    <!-- Photo 3: Cooper Outdoor -->
+                    <div class="portfolio-item group relative rounded-3xl overflow-hidden aspect-[4/5] shadow-xl border border-gray-100 dark:border-neutral-800" data-category="outdoor">
+                        <img src="https://images.unsplash.com/photo-1552053831-71594a27632d?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Cooper Golden Retriever Outdoor" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/30 to-transparent opacity-90 sm:opacity-0 sm:group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-8">
+                            <span class="text-studio-400 text-xs font-bold uppercase tracking-wider mb-1">Outdoor Adventure</span>
+                            <h3 class="text-white text-2xl font-bold mb-1">Cooper</h3>
+                            <p class="text-gray-300 text-sm">Golden hour meadow run with windblown ears</p>
+                        </div>
+                    </div>
+
+                    <!-- Photo 4: Puppy Outdoors -->
+                    <div class="portfolio-item group relative rounded-3xl overflow-hidden aspect-[4/5] shadow-xl border border-gray-100 dark:border-neutral-800" data-category="puppies outdoor">
+                        <img src="https://images.unsplash.com/photo-1583337130417-3346a1be7dee?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Barley the Puppy" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/30 to-transparent opacity-90 sm:opacity-0 sm:group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-8">
+                            <span class="text-studio-400 text-xs font-bold uppercase tracking-wider mb-1">Puppy Milestone</span>
+                            <h3 class="text-white text-2xl font-bold mb-1">Barley</h3>
+                            <p class="text-gray-300 text-sm">12-week-old pup discovering autumn leaves for the first time</p>
+                        </div>
+                    </div>
+
+                    <!-- Photo 5: Milo Regal Cat -->
+                    <div class="portfolio-item group relative rounded-3xl overflow-hidden aspect-[4/5] shadow-xl border border-gray-100 dark:border-neutral-800" data-category="cats">
+                        <img src="https://images.unsplash.com/photo-1573865526739-10659fec78a5?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Milo Feline Portrait" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/30 to-transparent opacity-90 sm:opacity-0 sm:group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-8">
+                            <span class="text-studio-400 text-xs font-bold uppercase tracking-wider mb-1">Feline Studio</span>
+                            <h3 class="text-white text-2xl font-bold mb-1">Milo</h3>
+                            <p class="text-gray-300 text-sm">Curious contemplation in soft directional lighting</p>
+                        </div>
+                    </div>
+
+                    <!-- Photo 6: Running Duo -->
+                    <div class="portfolio-item group relative rounded-3xl overflow-hidden aspect-[4/5] shadow-xl border border-gray-100 dark:border-neutral-800" data-category="outdoor">
+                        <img src="https://images.unsplash.com/photo-1548199973-03cce0bbc87b?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Buster and Daisy Sprinting" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/30 to-transparent opacity-90 sm:opacity-0 sm:group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-8">
+                            <span class="text-studio-400 text-xs font-bold uppercase tracking-wider mb-1">Full Speed Action</span>
+                            <h3 class="text-white text-2xl font-bold mb-1">Buster & Daisy</h3>
+                            <p class="text-gray-300 text-sm">High-speed capture of synchronized canine bliss</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Integrated Action Strip -->
+                <div class="mt-16 text-center flex flex-wrap justify-center items-center gap-4">
+                    <a href="dashboard.html" class="inline-flex items-center px-8 py-4 text-base font-bold rounded-full text-white bg-studio-600 hover:bg-studio-700 shadow-lg hover:shadow-xl transition-all duration-300 transform hover:-translate-y-1">
+                        <i class="fas fa-calendar-check mr-2 rtl:ml-2 rtl:mr-0"></i>Book a Session
+                    </a>
+                    <a href="#packages" class="inline-flex items-center px-8 py-4 text-base font-bold rounded-full text-studio-600 dark:text-studio-300 bg-studio-50 dark:bg-neutral-800 hover:bg-studio-100 border border-studio-200 dark:border-neutral-700 shadow-sm transition-all duration-300">
+                        <i class="fas fa-tags mr-2 rtl:ml-2 rtl:mr-0"></i>Explore Packages
+                    </a>
+                    <a href="contact.html" class="inline-flex items-center px-7 py-4 text-base font-semibold rounded-full text-gray-700 dark:text-gray-200 hover:text-studio-600 border border-gray-200 dark:border-neutral-700 transition-all">
+                        <i class="fas fa-comment-dots mr-2 rtl:ml-2 rtl:mr-0 text-studio-500"></i>Enquire Now
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 4: How the Session Works (Step-by-step Process with Pet Photography Overlay) -->
+        <section id="how-it-works" class="py-24 relative bg-neutral-950 text-white overflow-hidden">
+            <!-- Full bleed pet studio setup backdrop -->
+            <div class="absolute inset-0 opacity-25">
+                <img src="https://images.unsplash.com/photo-1555685812-4b943f1cb0eb?ixlib=rb-4.0.3&auto=format&fit=crop&w=2000&q=80" alt="Photographer in studio" class="w-full h-full object-cover">
+            </div>
+            <div class="absolute inset-0 bg-gradient-to-b from-neutral-950 via-neutral-900/90 to-neutral-950"></div>
+
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+                <div class="text-center max-w-3xl mx-auto mb-16">
+                    <span class="text-studio-400 font-semibold tracking-wider uppercase text-sm mb-3 block">Simple & Stress-Free</span>
+                    <h2 class="text-4xl md:text-5xl font-bold mb-4">How the Session Works</h2>
+                    <p class="text-gray-300 text-lg">We designed every phase of our process around animal comfort and human delight. Here is how we turn playtime into heirloom art.</p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                    <!-- Step 1 -->
+                    <div class="bg-white/10 dark:bg-neutral-800/60 backdrop-blur-md rounded-3xl p-8 border border-white/15 hover:border-studio-400/50 transition-all duration-300 flex flex-col h-full group hover:-translate-y-1">
+                        <div class="flex items-center justify-between mb-6">
+                            <div class="w-14 h-14 rounded-2xl bg-studio-600 text-white flex items-center justify-center text-xl font-bold shadow-lg">
+                                01
+                            </div>
+                            <i class="fas fa-comments text-2xl text-studio-400 opacity-60 group-hover:opacity-100 transition-opacity"></i>
+                        </div>
+                        <h3 class="text-xl font-bold mb-3 text-white">Pre-Session Consultation</h3>
+                        <p class="text-gray-300 text-sm leading-relaxed mb-4">
+                            We learn all about your pet's personality, triggers, favorite high-value treats, and aesthetic preferences to design the ideal custom shoot.
+                        </p>
+                        <span class="mt-auto text-xs font-semibold text-studio-400">Step 1 • Planning & Styling</span>
+                    </div>
+
+                    <!-- Step 2 -->
+                    <div class="bg-white/10 dark:bg-neutral-800/60 backdrop-blur-md rounded-3xl p-8 border border-white/15 hover:border-studio-400/50 transition-all duration-300 flex flex-col h-full group hover:-translate-y-1">
+                        <div class="flex items-center justify-between mb-6">
+                            <div class="w-14 h-14 rounded-2xl bg-studio-600 text-white flex items-center justify-center text-xl font-bold shadow-lg">
+                                02
+                            </div>
+                            <i class="fas fa-camera text-2xl text-studio-400 opacity-60 group-hover:opacity-100 transition-opacity"></i>
+                        </div>
+                        <h3 class="text-xl font-bold mb-3 text-white">The Playful Shoot</h3>
+                        <p class="text-gray-300 text-sm leading-relaxed mb-4">
+                            Zero rush, zero stress. We allow 15 minutes of sniff time and treats before raising a camera. Play, belly rubs, and positive reinforcement guide every click.
+                        </p>
+                        <span class="mt-auto text-xs font-semibold text-studio-400">Step 2 • The Experience</span>
+                    </div>
+
+                    <!-- Step 3 -->
+                    <div class="bg-white/10 dark:bg-neutral-800/60 backdrop-blur-md rounded-3xl p-8 border border-white/15 hover:border-studio-400/50 transition-all duration-300 flex flex-col h-full group hover:-translate-y-1">
+                        <div class="flex items-center justify-between mb-6">
+                            <div class="w-14 h-14 rounded-2xl bg-studio-600 text-white flex items-center justify-center text-xl font-bold shadow-lg">
+                                03
+                            </div>
+                            <i class="fas fa-magic text-2xl text-studio-400 opacity-60 group-hover:opacity-100 transition-opacity"></i>
+                        </div>
+                        <h3 class="text-xl font-bold mb-3 text-white">Artistic Reveal Gallery</h3>
+                        <p class="text-gray-300 text-sm leading-relaxed mb-4">
+                            Within 7 days, view your private online gallery of meticulously retouched proofs. We help you choose your favorite digital portraits and wall art layouts.
+                        </p>
+                        <span class="mt-auto text-xs font-semibold text-studio-400">Step 3 • Image Selection</span>
+                    </div>
+
+                    <!-- Step 4 -->
+                    <div class="bg-white/10 dark:bg-neutral-800/60 backdrop-blur-md rounded-3xl p-8 border border-white/15 hover:border-studio-400/50 transition-all duration-300 flex flex-col h-full group hover:-translate-y-1">
+                        <div class="flex items-center justify-between mb-6">
+                            <div class="w-14 h-14 rounded-2xl bg-studio-600 text-white flex items-center justify-center text-xl font-bold shadow-lg">
+                                04
+                            </div>
+                            <i class="fas fa-box-open text-2xl text-studio-400 opacity-60 group-hover:opacity-100 transition-opacity"></i>
+                        </div>
+                        <h3 class="text-xl font-bold mb-3 text-white">Heirloom Delivery</h3>
+                        <p class="text-gray-300 text-sm leading-relaxed mb-4">
+                            Archival fine-art canvases, Italian linen albums, and high-resolution digital downloads are hand-checked and delivered directly to your front door.
+                        </p>
+                        <span class="mt-auto text-xs font-semibold text-studio-400">Step 4 • Archival Artwork</span>
+                    </div>
+                </div>
+
+                <div class="mt-14 flex flex-wrap justify-center gap-4">
+                    <a href="dashboard.html" class="inline-flex items-center bg-studio-600 hover:bg-studio-500 text-white px-8 py-4 rounded-full font-bold transition-all shadow-lg hover:shadow-xl">
+                        <i class="fas fa-calendar-check mr-2 rtl:ml-2 rtl:mr-0"></i>Book a Session
+                    </a>
+                    <a href="#packages" class="inline-flex items-center bg-white/10 hover:bg-white/20 text-white px-7 py-4 rounded-full font-semibold border border-white/20 transition-all">
+                        <i class="fas fa-tags mr-2 rtl:ml-2 rtl:mr-0 text-studio-400"></i>Explore Packages
+                    </a>
+                    <a href="contact.html" class="inline-flex items-center bg-transparent hover:bg-white/10 text-studio-300 hover:text-white px-6 py-4 rounded-full font-semibold border border-studio-500/40 transition-all">
+                        <i class="fas fa-comment-dots mr-2 rtl:ml-2 rtl:mr-0"></i>Enquire Now
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 5: Pet Care During the Shoot (Welfare & Safety Guarantee) -->
+        <section id="pet-care" class="py-24 bg-studio-50/70 dark:bg-neutral-850 relative overflow-hidden transition-colors">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+                    <div>
+                        <span class="text-studio-600 dark:text-studio-400 font-semibold tracking-wider uppercase text-sm mb-3 block">Safety & Comfort First</span>
+                        <h2 class="text-4xl md:text-5xl font-bold mb-6 tracking-tight">Pet Care During the Shoot</h2>
+                        <p class="text-gray-600 dark:text-gray-300 text-lg leading-relaxed mb-8">
+                            A photo session should never cause anxiety. Our studio adheres strictly to certified animal welfare protocols to ensure every pet feels safe, respected, and happy throughout the entire shoot.
+                        </p>
+
+                        <div class="space-y-6">
+                            <div class="flex items-start">
+                                <div class="w-12 h-12 rounded-2xl bg-studio-100 dark:bg-studio-900/40 text-studio-600 dark:text-studio-400 flex items-center justify-center flex-shrink-0 text-xl mt-1">
+                                    <i class="fas fa-shield-cat"></i>
+                                </div>
+                                <div class="ml-5 rtl:mr-5 rtl:ml-0">
+                                    <h3 class="text-xl font-bold mb-1">Fear-Free Handling Techniques</h3>
+                                    <p class="text-gray-600 dark:text-gray-400 text-sm">We read micro-expressions and body posture. If your pet signals hesitation, we immediately switch activity or give them comforting space.</p>
+                                </div>
+                            </div>
+
+                            <div class="flex items-start">
+                                <div class="w-12 h-12 rounded-2xl bg-studio-100 dark:bg-studio-900/40 text-studio-600 dark:text-studio-400 flex items-center justify-center flex-shrink-0 text-xl mt-1">
+                                    <i class="fas fa-bone"></i>
+                                </div>
+                                <div class="ml-5 rtl:mr-5 rtl:ml-0">
+                                    <h3 class="text-xl font-bold mb-1">Treats, Play & Sensory Decompression</h3>
+                                    <p class="text-gray-600 dark:text-gray-400 text-sm">Unlimited freeze-dried single ingredient rewards, peanut butter lick-mats, and scent enrichment toys make the studio feel like an amusement park.</p>
+                                </div>
+                            </div>
+
+                            <div class="flex items-start">
+                                <div class="w-12 h-12 rounded-2xl bg-studio-100 dark:bg-studio-900/40 text-studio-600 dark:text-studio-400 flex items-center justify-center flex-shrink-0 text-xl mt-1">
+                                    <i class="fas fa-volume-mute"></i>
+                                </div>
+                                <div class="ml-5 rtl:mr-5 rtl:ml-0">
+                                    <h3 class="text-xl font-bold mb-1">Whisper-Quiet Animal-Safe Strobe Lights</h3>
+                                    <p class="text-gray-600 dark:text-gray-400 text-sm">We use specialized diffused lighting that creates zero loud pops and emits zero heat, ensuring pets don't flinch or become startled.</p>
+                                </div>
+                            </div>
+
+                            <div class="flex items-start">
+                                <div class="w-12 h-12 rounded-2xl bg-studio-100 dark:bg-studio-900/40 text-studio-600 dark:text-studio-400 flex items-center justify-center flex-shrink-0 text-xl mt-1">
+                                    <i class="fas fa-heart-pulse"></i>
+                                </div>
+                                <div class="ml-5 rtl:mr-5 rtl:ml-0">
+                                    <h3 class="text-xl font-bold mb-1">Non-Slip Floors & Clean Sanitized Space</h3>
+                                    <p class="text-gray-600 dark:text-gray-400 text-sm">Paws have solid grip with non-slip studio rugs, eliminating slip anxiety. The studio is thoroughly disinfected with pet-safe solutions between visits.</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="mt-8 pt-6 border-t border-gray-200 dark:border-neutral-700 flex gap-4">
+                            <a href="dashboard.html" class="bg-studio-600 hover:bg-studio-700 text-white px-6 py-3 rounded-full text-xs font-bold transition-all shadow-sm">
+                                Book a Session
+                            </a>
+                            <a href="contact.html" class="bg-white dark:bg-neutral-800 text-gray-700 dark:text-gray-200 hover:text-studio-600 px-6 py-3 rounded-full text-xs font-bold border border-gray-200 dark:border-neutral-700 transition-all">
+                                Enquire Now
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="relative">
+                        <div class="relative rounded-3xl overflow-hidden shadow-2xl aspect-[4/5] border-4 border-white dark:border-neutral-800">
+                            <img src="https://images.unsplash.com/photo-1601758124510-52d02ddb7cbd?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80" alt="Photographer gently interacting with dog" class="w-full h-full object-cover">
+                            <div class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent"></div>
+                            <div class="absolute bottom-6 left-6 right-6 text-white bg-neutral-900/80 backdrop-blur-md p-5 rounded-2xl border border-white/10">
+                                <div class="flex items-center gap-3">
+                                    <div class="w-10 h-10 rounded-full bg-studio-500 flex items-center justify-center text-white font-bold">
+                                        <i class="fas fa-award"></i>
+                                    </div>
+                                    <div>
+                                        <div class="font-bold text-sm">Certified Low-Stress Animal Handling</div>
+                                        <div class="text-xs text-gray-300">Patience, treats, and love in every single frame</div>
+                                    </div>
+                                </div>
+                            </div>
                         </div>
                     </div>
                 </div>
             </div>
         </section>
 
-        <!-- Why Choose Us -->
-        <section class="py-24 bg-white dark:bg-neutral-900">
+        <!-- SECTION 6: Pet Preparation Tips (Actionable Guide for Pet Parents) -->
+        <section id="prep-tips" class="py-24 bg-white dark:bg-neutral-900 relative transition-colors">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center max-w-3xl mx-auto mb-16">
+                    <span class="text-studio-600 dark:text-studio-400 font-semibold tracking-wider uppercase text-sm mb-3 block">Owner's Checklist</span>
+                    <h2 class="text-4xl md:text-5xl font-bold mb-4 tracking-tight">Pet Preparation Tips</h2>
+                    <p class="text-gray-600 dark:text-gray-400 text-lg">A few simple preparations before shoot day make a massive difference in your pet's comfort and confidence.</p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                    <!-- Tip 1 -->
+                    <div class="bg-studio-50/70 dark:bg-neutral-800 rounded-3xl p-8 border border-studio-100 dark:border-neutral-700 hover:shadow-lg transition-all flex flex-col">
+                        <div class="w-14 h-14 rounded-2xl bg-studio-100 dark:bg-studio-900/40 text-studio-600 dark:text-studio-400 flex items-center justify-center text-2xl mb-6">
+                            <i class="fas fa-running"></i>
+                        </div>
+                        <h3 class="text-xl font-bold mb-3">1. Exercise Beforehand</h3>
+                        <p class="text-gray-600 dark:text-gray-300 text-sm leading-relaxed mb-4">
+                            Take your dog on a brisk 30-40 minute walk or play session before arriving. Burning off initial excess zoomies leaves them relaxed and attentive during the shoot.
+                        </p>
+                        <div class="mt-auto pt-4 border-t border-gray-200 dark:border-neutral-700 text-xs font-semibold text-studio-600 dark:text-studio-400">
+                            ★ Tip: Avoid tiring them to total exhaustion
+                        </div>
+                    </div>
+
+                    <!-- Tip 2 -->
+                    <div class="bg-studio-50/70 dark:bg-neutral-800 rounded-3xl p-8 border border-studio-100 dark:border-neutral-700 hover:shadow-lg transition-all flex flex-col">
+                        <div class="w-14 h-14 rounded-2xl bg-studio-100 dark:bg-studio-900/40 text-studio-600 dark:text-studio-400 flex items-center justify-center text-2xl mb-6">
+                            <i class="fas fa-hotdog"></i>
+                        </div>
+                        <h3 class="text-xl font-bold mb-3">2. Bring Favorite Treats</h3>
+                        <p class="text-gray-600 dark:text-gray-300 text-sm leading-relaxed mb-4">
+                            Pack high-value smelling treats they don't get every day (hot dog bites, roast chicken, sharp cheddar cheese) plus their all-time favorite squeaky toy or ball.
+                        </p>
+                        <div class="mt-auto pt-4 border-t border-gray-200 dark:border-neutral-700 text-xs font-semibold text-studio-600 dark:text-studio-400">
+                            ★ Tip: Feed a slightly smaller breakfast on shoot day
+                        </div>
+                    </div>
+
+                    <!-- Tip 3 -->
+                    <div class="bg-studio-50/70 dark:bg-neutral-800 rounded-3xl p-8 border border-studio-100 dark:border-neutral-700 hover:shadow-lg transition-all flex flex-col">
+                        <div class="w-14 h-14 rounded-2xl bg-studio-100 dark:bg-studio-900/40 text-studio-600 dark:text-studio-400 flex items-center justify-center text-2xl mb-6">
+                            <i class="fas fa-bath"></i>
+                        </div>
+                        <h3 class="text-xl font-bold mb-3">3. Gentle Grooming</h3>
+                        <p class="text-gray-600 dark:text-gray-300 text-sm leading-relaxed mb-4">
+                            Brush their coat the day before, gently wipe around eyes and nose, and trim nails. Avoid drastic haircuts right before the shoot so their natural look shines.
+                        </p>
+                        <div class="mt-auto pt-4 border-t border-gray-200 dark:border-neutral-700 text-xs font-semibold text-studio-600 dark:text-studio-400">
+                            ★ Tip: Bring a favorite brush for quick touch-ups
+                        </div>
+                    </div>
+
+                    <!-- Tip 4 -->
+                    <div class="bg-studio-50/70 dark:bg-neutral-800 rounded-3xl p-8 border border-studio-100 dark:border-neutral-700 hover:shadow-lg transition-all flex flex-col">
+                        <div class="w-14 h-14 rounded-2xl bg-studio-100 dark:bg-studio-900/40 text-studio-600 dark:text-studio-400 flex items-center justify-center text-2xl mb-6">
+                            <i class="fas fa-smile-beam"></i>
+                        </div>
+                        <h3 class="text-xl font-bold mb-3">4. Stay Cheerful & Chill</h3>
+                        <p class="text-gray-600 dark:text-gray-300 text-sm leading-relaxed mb-4">
+                            Pets are psychic sponges for owner emotions. If you are anxious about them sitting still, they will sense tension. Laugh off mistakes and enjoy the fun!
+                        </p>
+                        <div class="mt-auto pt-4 border-t border-gray-200 dark:border-neutral-700 text-xs font-semibold text-studio-600 dark:text-studio-400">
+                            ★ Tip: There are zero bad behaviors in our studio
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 7: Photography Packages & Pricing (Explore Packages) -->
+        <section id="packages" class="py-24 bg-studio-50 dark:bg-neutral-850 relative overflow-hidden transition-colors">
+            <!-- Subtle Pet Photography Watermark Overlay -->
+            <div class="absolute inset-0 opacity-5 dark:opacity-10 pointer-events-none">
+                <img src="https://images.unsplash.com/photo-1548199973-03cce0bbc87b?ixlib=rb-4.0.3&auto=format&fit=crop&w=2000&q=80" alt="Dog background" class="w-full h-full object-cover">
+            </div>
+
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+                <div class="text-center max-w-3xl mx-auto mb-16">
+                    <span class="text-studio-600 dark:text-studio-400 font-semibold tracking-wider uppercase text-sm mb-3 block">Investment & Keepsakes</span>
+                    <h2 class="text-4xl md:text-5xl font-bold mb-4 tracking-tight">Explore Packages & Pricing</h2>
+                    <p class="text-gray-600 dark:text-gray-400 text-lg">Clear, upfront, and transparent pricing. Every package includes dedicated time, master hand-retouching, and print rights.</p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8 items-stretch">
+                    <!-- Package 1: The Petite Portrait -->
+                    <div class="bg-white dark:bg-neutral-900 rounded-3xl p-8 sm:p-10 shadow-lg border border-gray-100 dark:border-neutral-800 hover:-translate-y-2 transition-transform duration-300 flex flex-col">
+                        <div class="w-14 h-14 bg-studio-100 dark:bg-studio-900/30 rounded-2xl flex items-center justify-center mb-6">
+                            <i class="fas fa-camera text-2xl text-studio-600 dark:text-studio-400"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold mb-2">The Petite Portrait</h3>
+                        <p class="text-gray-500 text-sm mb-6">Ideal for single pet fine art headshots or milestone updates.</p>
+                        
+                        <div class="mb-8">
+                            <span class="text-4xl font-extrabold text-neutral-900 dark:text-white">$199</span>
+                            <span class="text-gray-500 text-sm">/ session</span>
+                        </div>
+
+                        <ul class="space-y-3.5 mb-8 text-sm text-gray-700 dark:text-gray-300">
+                            <li class="flex items-center"><i class="fas fa-check text-studio-500 mr-3 rtl:ml-3 rtl:mr-0"></i> 45-Minute Studio Session</li>
+                            <li class="flex items-center"><i class="fas fa-check text-studio-500 mr-3 rtl:ml-3 rtl:mr-0"></i> 1 Pet Included</li>
+                            <li class="flex items-center"><i class="fas fa-check text-studio-500 mr-3 rtl:ml-3 rtl:mr-0"></i> 10 Master Retouched Digitals</li>
+                            <li class="flex items-center"><i class="fas fa-check text-studio-500 mr-3 rtl:ml-3 rtl:mr-0"></i> 2 Backdrop Color Selections</li>
+                            <li class="flex items-center"><i class="fas fa-check text-studio-500 mr-3 rtl:ml-3 rtl:mr-0"></i> Online Proofing Gallery</li>
+                        </ul>
+
+                        <div class="mt-auto space-y-2">
+                            <a href="dashboard.html" class="block w-full py-3.5 px-4 bg-gray-50 dark:bg-neutral-800 hover:bg-studio-50 dark:hover:bg-neutral-700 text-center font-bold rounded-xl transition-colors text-studio-600 dark:text-studio-400 border border-gray-200 dark:border-neutral-700 shadow-sm text-sm">
+                                <i class="fas fa-calendar-check mr-2 rtl:ml-2 rtl:mr-0"></i>Book a Session
+                            </a>
+                            <a href="contact.html" class="block w-full py-2 text-center text-xs text-gray-500 hover:text-studio-600">
+                                Enquire about this package →
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Package 2: The Signature Experience (Highlighted / Most Popular) -->
+                    <div class="bg-neutral-900 dark:bg-neutral-950 rounded-3xl p-8 sm:p-10 shadow-2xl border-2 border-studio-500 relative hover:-translate-y-2 transition-transform duration-300 flex flex-col text-white">
+                        <div class="absolute -top-4 left-1/2 -translate-x-1/2">
+                            <span class="bg-studio-500 text-white text-xs font-extrabold uppercase tracking-wider py-1.5 px-4 rounded-full shadow-md">
+                                ★ Most Popular Choice
+                            </span>
+                        </div>
+
+                        <div class="w-14 h-14 bg-neutral-800 rounded-2xl flex items-center justify-center mb-6 mt-2">
+                            <i class="fas fa-star text-2xl text-studio-400"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold mb-2 text-white">The Signature Experience</h3>
+                        <p class="text-gray-400 text-sm mb-6">Our flagship session tailored for studio or golden outdoor portraits.</p>
+                        
+                        <div class="mb-8">
+                            <span class="text-4xl font-extrabold text-white">$349</span>
+                            <span class="text-gray-400 text-sm">/ session</span>
+                        </div>
+
+                        <ul class="space-y-3.5 mb-8 text-sm text-gray-300">
+                            <li class="flex items-center"><i class="fas fa-check text-studio-400 mr-3 rtl:ml-3 rtl:mr-0"></i> 90-Minute Unhurried Shoot</li>
+                            <li class="flex items-center"><i class="fas fa-check text-studio-400 mr-3 rtl:ml-3 rtl:mr-0"></i> Choice of Studio OR Outdoor Location</li>
+                            <li class="flex items-center"><i class="fas fa-check text-studio-400 mr-3 rtl:ml-3 rtl:mr-0"></i> Up to 2 Pets + Human Family Members</li>
+                            <li class="flex items-center"><i class="fas fa-check text-studio-400 mr-3 rtl:ml-3 rtl:mr-0"></i> 25 Master Retouched High-Res Digitals</li>
+                            <li class="flex items-center"><i class="fas fa-check text-studio-400 mr-3 rtl:ml-3 rtl:mr-0"></i> $100 Fine Art Print Credit Included</li>
+                            <li class="flex items-center"><i class="fas fa-check text-studio-400 mr-3 rtl:ml-3 rtl:mr-0"></i> Full Personal Reproduction Release</li>
+                        </ul>
+
+                        <div class="mt-auto space-y-2">
+                            <a href="dashboard.html" class="block w-full py-3.5 px-4 bg-studio-600 hover:bg-studio-500 text-white text-center font-bold rounded-xl transition-colors shadow-lg shadow-studio-600/30 text-sm">
+                                <i class="fas fa-calendar-check mr-2 rtl:ml-2 rtl:mr-0"></i>Book a Session
+                            </a>
+                            <a href="contact.html" class="block w-full py-2 text-center text-xs text-studio-300 hover:text-white">
+                                Enquire about this package →
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Package 3: The Heirloom Legacy -->
+                    <div class="bg-white dark:bg-neutral-900 rounded-3xl p-8 sm:p-10 shadow-lg border border-gray-100 dark:border-neutral-800 hover:-translate-y-2 transition-transform duration-300 flex flex-col">
+                        <div class="w-14 h-14 bg-studio-100 dark:bg-studio-900/30 rounded-2xl flex items-center justify-center mb-6">
+                            <i class="fas fa-crown text-2xl text-studio-600 dark:text-studio-400"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold mb-2">The Heirloom Legacy</h3>
+                        <p class="text-gray-500 text-sm mb-6">The definitive fine-art experience with museum-grade wall artwork.</p>
+                        
+                        <div class="mb-8">
+                            <span class="text-4xl font-extrabold text-neutral-900 dark:text-white">$599</span>
+                            <span class="text-gray-500 text-sm">/ session</span>
+                        </div>
+
+                        <ul class="space-y-3.5 mb-8 text-sm text-gray-700 dark:text-gray-300">
+                            <li class="flex items-center"><i class="fas fa-check text-studio-500 mr-3 rtl:ml-3 rtl:mr-0"></i> 2.5-Hour Multi-Location Experience</li>
+                            <li class="flex items-center"><i class="fas fa-check text-studio-500 mr-3 rtl:ml-3 rtl:mr-0"></i> Both Studio AND Sunset Outdoor</li>
+                            <li class="flex items-center"><i class="fas fa-check text-studio-500 mr-3 rtl:ml-3 rtl:mr-0"></i> All Household Pets & Entire Family</li>
+                            <li class="flex items-center"><i class="fas fa-check text-studio-500 mr-3 rtl:ml-3 rtl:mr-0"></i> All 50+ High-Resolution Digital Files</li>
+                            <li class="flex items-center"><i class="fas fa-check text-studio-500 mr-3 rtl:ml-3 rtl:mr-0"></i> 16x20 Museum Gallery Wrapped Canvas</li>
+                            <li class="flex items-center"><i class="fas fa-check text-studio-500 mr-3 rtl:ml-3 rtl:mr-0"></i> Handcrafted Keepsake Linen Folio Box</li>
+                        </ul>
+
+                        <div class="mt-auto space-y-2">
+                            <a href="dashboard.html" class="block w-full py-3.5 px-4 bg-gray-50 dark:bg-neutral-800 hover:bg-studio-50 dark:hover:bg-neutral-700 text-center font-bold rounded-xl transition-colors text-studio-600 dark:text-studio-400 border border-gray-200 dark:border-neutral-700 shadow-sm text-sm">
+                                <i class="fas fa-calendar-check mr-2 rtl:ml-2 rtl:mr-0"></i>Book a Session
+                            </a>
+                            <a href="contact.html" class="block w-full py-2 text-center text-xs text-gray-500 hover:text-studio-600">
+                                Enquire about this package →
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Custom Shoot Banner -->
+                <div class="mt-12 p-8 rounded-3xl bg-white dark:bg-neutral-900 border border-gray-200 dark:border-neutral-800 text-center max-w-3xl mx-auto shadow-sm">
+                    <h4 class="text-xl font-bold mb-2">Looking for a custom multi-pet session or commercial shoot?</h4>
+                    <p class="text-gray-600 dark:text-gray-400 text-sm mb-6">We regularly craft bespoke arrangements for breeders, commercial pet brands, and families with more than 3 companions.</p>
+                    <div class="flex flex-wrap justify-center gap-3">
+                        <a href="contact.html" class="bg-studio-600 hover:bg-studio-700 text-white px-6 py-3 rounded-full text-xs font-bold transition-all shadow-sm">
+                            <i class="fas fa-comment-dots mr-2 rtl:ml-2 rtl:mr-0"></i>Enquire Now
+                        </a>
+                        <a href="#portfolio" class="bg-gray-100 dark:bg-neutral-800 text-gray-700 dark:text-gray-200 hover:bg-studio-50 px-6 py-3 rounded-full text-xs font-bold transition-all">
+                            <i class="fas fa-images mr-2 rtl:ml-2 rtl:mr-0 text-studio-500"></i>View Portfolio
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 8: Meet the Photographer (Profile of Jessica Vance) -->
+        <section id="photographer" class="py-24 bg-white dark:bg-neutral-900 transition-colors">
             <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
                 <div class="flex flex-col lg:flex-row items-center gap-16">
                     <div class="w-full lg:w-1/2">
-                        <img src="https://images.unsplash.com/photo-1601758124510-52d02ddb7cbd?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80" alt="Photographer with dog" class="rounded-3xl shadow-2xl">
+                        <div class="relative max-w-md mx-auto lg:mx-0">
+                            <div class="rounded-3xl overflow-hidden shadow-2xl aspect-[4/5] border-4 border-white dark:border-neutral-800">
+                                <img src="https://images.unsplash.com/photo-1601758124510-52d02ddb7cbd?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80" alt="Jessica Vance Lead Pet Photographer" class="w-full h-full object-cover">
+                            </div>
+                            <div class="absolute -bottom-6 -right-6 bg-studio-600 text-white p-5 rounded-2xl shadow-xl flex items-center gap-3">
+                                <i class="fas fa-camera text-2xl"></i>
+                                <div>
+                                    <div class="font-extrabold text-lg leading-tight">10+ Years</div>
+                                    <div class="text-xs text-studio-100">Pet Portraiture</div>
+                                </div>
+                            </div>
+                        </div>
                     </div>
-                    <div class="w-full lg:w-1/2 space-y-8">
-                        <h2 class="text-4xl font-bold">Why Pet Parents Love Us</h2>
-                        <div class="space-y-6">
-                            <div class="flex">
-                                <div class="flex-shrink-0 mt-1">
-                                    <div class="w-12 h-12 bg-studio-100 dark:bg-studio-900/40 rounded-full flex items-center justify-center text-studio-600 dark:text-studio-400">
-                                        <i class="fas fa-heart"></i>
-                                    </div>
-                                </div>
-                                <div class="ml-6 rtl:mr-6 rtl:ml-0">
-                                    <h4 class="text-xl font-semibold mb-2">Pet-First Approach</h4>
-                                    <p class="text-gray-600 dark:text-gray-400">We work at your pet's pace. No stress, just treats, play, and capturing their authentic self.</p>
-                                </div>
+
+                    <div class="w-full lg:w-1/2 space-y-6">
+                        <span class="text-studio-600 dark:text-studio-400 font-semibold tracking-wider uppercase text-sm block">The Artist Behind the Lens</span>
+                        <h2 class="text-4xl md:text-5xl font-bold tracking-tight">Meet Jessica Vance</h2>
+                        <h3 class="text-xl text-studio-600 dark:text-studio-400 font-medium">Founder & Master Pet Portrait Artist</h3>
+                        
+                        <p class="text-gray-600 dark:text-gray-300 leading-relaxed">
+                            "My love affair with pet photography began when I adopted my rescue Golden Retriever, Barnaby. I realized that the honest, goofy, loving photos I took of him were the most irreplaceable things I owned. I made it my life's mission to give that exact treasure to every pet parent."
+                        </p>
+
+                        <p class="text-gray-600 dark:text-gray-300 leading-relaxed">
+                            With formal training in fine art portraiture and certification in canine and feline behavioral psychology, Jessica speaks 'pet'. She understands when a dog needs an extra minute to sniff, or when a cat wants to watch from a safe perch before stepping into the spotlight.
+                        </p>
+
+                        <div class="grid grid-cols-3 gap-6 pt-6 border-t border-gray-100 dark:border-neutral-800">
+                            <div>
+                                <h4 class="text-3xl font-extrabold text-neutral-900 dark:text-white">500+</h4>
+                                <span class="text-xs text-gray-500 uppercase tracking-wide">Pets Photographed</span>
                             </div>
-                            <div class="flex">
-                                <div class="flex-shrink-0 mt-1">
-                                    <div class="w-12 h-12 bg-studio-100 dark:bg-studio-900/40 rounded-full flex items-center justify-center text-studio-600 dark:text-studio-400">
-                                        <i class="fas fa-palette"></i>
-                                    </div>
-                                </div>
-                                <div class="ml-6 rtl:mr-6 rtl:ml-0">
-                                    <h4 class="text-xl font-semibold mb-2">Fine Art Retouching</h4>
-                                    <p class="text-gray-600 dark:text-gray-400">Every selected image undergoes meticulous retouching to create a true piece of art.</p>
-                                </div>
+                            <div>
+                                <h4 class="text-3xl font-extrabold text-studio-600 dark:text-studio-400">12</h4>
+                                <span class="text-xs text-gray-500 uppercase tracking-wide">Art Awards</span>
                             </div>
-                            <div class="flex">
-                                <div class="flex-shrink-0 mt-1">
-                                    <div class="w-12 h-12 bg-studio-100 dark:bg-studio-900/40 rounded-full flex items-center justify-center text-studio-600 dark:text-studio-400">
-                                        <i class="fas fa-images"></i>
-                                    </div>
-                                </div>
-                                <div class="ml-6 rtl:mr-6 rtl:ml-0">
-                                    <h4 class="text-xl font-semibold mb-2">Premium Heirloom Prints</h4>
-                                    <p class="text-gray-600 dark:text-gray-400">We offer archival-quality wall art, canvases, and albums that last generations.</p>
-                                </div>
+                            <div>
+                                <h4 class="text-3xl font-extrabold text-neutral-900 dark:text-white">100%</h4>
+                                <span class="text-xs text-gray-500 uppercase tracking-wide">Paws Approved</span>
                             </div>
+                        </div>
+
+                        <div class="pt-4 flex flex-wrap gap-4">
+                            <a href="dashboard.html" class="bg-studio-600 hover:bg-studio-700 text-white px-7 py-3 rounded-full text-sm font-bold shadow-sm transition-all">
+                                <i class="fas fa-calendar-check mr-2 rtl:ml-2 rtl:mr-0"></i>Book a Session with Jessica
+                            </a>
+                            <a href="contact.html" class="bg-gray-100 dark:bg-neutral-800 hover:bg-studio-50 text-gray-800 dark:text-gray-200 px-6 py-3 rounded-full text-sm font-semibold transition-all">
+                                <i class="fas fa-comment-dots mr-2 rtl:ml-2 rtl:mr-0 text-studio-500"></i>Enquire Now
+                            </a>
                         </div>
                     </div>
                 </div>
             </div>
         </section>
 
-        <!-- Testimonials -->
-        <section class="py-24 bg-studio-50 dark:bg-neutral-800">
-            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-                <div class="text-center mb-16">
-                    <h2 class="text-4xl font-bold mb-4">Client Stories</h2>
-                    <p class="text-gray-600 dark:text-gray-400">Hear from families who have trusted us with their memories.</p>
+        <!-- SECTION 9: Client Testimonials (Social Proof & Reviews) -->
+        <section id="testimonials" class="py-24 bg-studio-50 dark:bg-neutral-850 relative overflow-hidden transition-colors">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+                <div class="text-center max-w-3xl mx-auto mb-16">
+                    <span class="text-studio-600 dark:text-studio-400 font-semibold tracking-wider uppercase text-sm mb-3 block">Real Pet Parent Stories</span>
+                    <h2 class="text-4xl md:text-5xl font-bold mb-4 tracking-tight">Client Testimonials</h2>
+                    <p class="text-gray-600 dark:text-gray-400 text-lg">Read what fellow dog, cat, and pet owners say about their experience with Paws & Pose.</p>
                 </div>
-                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-                    <div class="bg-white dark:bg-neutral-900 p-8 rounded-3xl shadow-sm border border-gray-100 dark:border-neutral-800 hover:-translate-y-1 transition-transform duration-300 flex flex-col">
-                        <div class="text-studio-400 mb-6 flex gap-x-1">
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <!-- Review 1 -->
+                    <div class="bg-white dark:bg-neutral-900 p-8 rounded-3xl shadow-sm border border-gray-100 dark:border-neutral-800 hover:-translate-y-1.5 transition-all duration-300 flex flex-col">
+                        <div class="text-studio-400 mb-4 flex gap-x-1 text-sm">
                             <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
                         </div>
-                        <p class="text-gray-700 dark:text-gray-300 mb-8 italic">"They captured Buster's goofy smile perfectly! The session was so relaxed, and the final prints look stunning in our living room."</p>
-                        <div class="flex items-center mt-auto">
-                            <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?ixlib=rb-4.0.3&auto=format&fit=crop&w=150&q=80" alt="Client" class="w-12 h-12 rounded-full mr-4 rtl:ml-4 rtl:mr-0 object-cover">
+                        <p class="text-gray-700 dark:text-gray-300 mb-6 italic text-sm leading-relaxed">
+                            "They captured Buster's goofy smile so perfectly! He's usually terrified of cameras, but Jessica was so gentle and patient. The large framed canvas now hangs as the centerpiece of our living room."
+                        </p>
+                        <div class="flex items-center mt-auto pt-4 border-t border-gray-100 dark:border-neutral-800">
+                            <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?ixlib=rb-4.0.3&auto=format&fit=crop&w=150&q=80" alt="Sarah Jenkins" class="w-12 h-12 rounded-full mr-4 rtl:ml-4 rtl:mr-0 object-cover shadow-sm">
                             <div>
-                                <h5 class="font-semibold text-sm">Sarah Jenkins</h5>
-                                <span class="text-gray-500 text-xs">Pet Parent to Buster</span>
+                                <h4 class="font-bold text-sm">Sarah Jenkins</h4>
+                                <span class="text-studio-600 dark:text-studio-400 text-xs font-semibold">Pet Parent to Buster (Golden Retriever)</span>
                             </div>
                         </div>
                     </div>
-                    <div class="bg-white dark:bg-neutral-900 p-8 rounded-3xl shadow-sm border border-gray-100 dark:border-neutral-800 hover:-translate-y-1 transition-transform duration-300 flex flex-col">
-                        <div class="text-studio-400 mb-6 flex gap-x-1">
+
+                    <!-- Review 2 -->
+                    <div class="bg-white dark:bg-neutral-900 p-8 rounded-3xl shadow-sm border border-gray-100 dark:border-neutral-800 hover:-translate-y-1.5 transition-all duration-300 flex flex-col">
+                        <div class="text-studio-400 mb-4 flex gap-x-1 text-sm">
                             <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
                         </div>
-                        <p class="text-gray-700 dark:text-gray-300 mb-8 italic">"I was worried my hyperactive puppy wouldn't sit still, but the photographer was incredibly patient. The results are pure magic!"</p>
-                        <div class="flex items-center mt-auto">
-                            <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?ixlib=rb-4.0.3&auto=format&fit=crop&w=150&q=80" alt="Client" class="w-12 h-12 rounded-full mr-4 rtl:ml-4 rtl:mr-0 object-cover">
+                        <p class="text-gray-700 dark:text-gray-300 mb-6 italic text-sm leading-relaxed">
+                            "I honestly thought our hyperactive 6-month Frenchie would make good photos impossible. The photographer brought squeakers and dried beef treats that worked like magic. The photos are pure art!"
+                        </p>
+                        <div class="flex items-center mt-auto pt-4 border-t border-gray-100 dark:border-neutral-800">
+                            <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?ixlib=rb-4.0.3&auto=format&fit=crop&w=150&q=80" alt="Michael Chen" class="w-12 h-12 rounded-full mr-4 rtl:ml-4 rtl:mr-0 object-cover shadow-sm">
                             <div>
-                                <h5 class="font-semibold text-sm">Michael Chen</h5>
-                                <span class="text-gray-500 text-xs">Pet Parent to Milo</span>
+                                <h4 class="font-bold text-sm">Michael Chen</h4>
+                                <span class="text-studio-600 dark:text-studio-400 text-xs font-semibold">Pet Parent to Milo (French Bulldog)</span>
                             </div>
                         </div>
                     </div>
-                    <div class="bg-white dark:bg-neutral-900 p-8 rounded-3xl shadow-sm border border-gray-100 dark:border-neutral-800 hover:-translate-y-1 transition-transform duration-300 flex flex-col md:col-span-2 md:w-[calc(50%-1rem)] md:mx-auto lg:col-span-1 lg:w-full lg:mx-0">
-                        <div class="text-studio-400 mb-6 flex gap-x-1">
+
+                    <!-- Review 3 -->
+                    <div class="bg-white dark:bg-neutral-900 p-8 rounded-3xl shadow-sm border border-gray-100 dark:border-neutral-800 hover:-translate-y-1.5 transition-all duration-300 flex flex-col">
+                        <div class="text-studio-400 mb-4 flex gap-x-1 text-sm">
                             <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
                         </div>
-                        <p class="text-gray-700 dark:text-gray-300 mb-8 italic">"A truly premium experience. The folio box we ordered is absolute perfection. These are heirloom pieces we will cherish forever."</p>
-                        <div class="flex items-center mt-auto">
-                            <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?ixlib=rb-4.0.3&auto=format&fit=crop&w=150&q=80" alt="Client" class="w-12 h-12 rounded-full mr-4 rtl:ml-4 rtl:mr-0 object-cover">
+                        <p class="text-gray-700 dark:text-gray-300 mb-6 italic text-sm leading-relaxed">
+                            "A truly premium, high-touch luxury experience. As a cat owner, I was blown away by their silent lighting equipment and patience. The Italian linen album is something our family will treasure forever."
+                        </p>
+                        <div class="flex items-center mt-auto pt-4 border-t border-gray-100 dark:border-neutral-800">
+                            <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?ixlib=rb-4.0.3&auto=format&fit=crop&w=150&q=80" alt="Elena Rodriguez" class="w-12 h-12 rounded-full mr-4 rtl:ml-4 rtl:mr-0 object-cover shadow-sm">
                             <div>
-                                <h5 class="font-semibold text-sm">Elena Rodriguez</h5>
-                                <span class="text-gray-500 text-xs">Pet Parent to Luna</span>
+                                <h4 class="font-bold text-sm">Elena Rodriguez</h4>
+                                <span class="text-studio-600 dark:text-studio-400 text-xs font-semibold">Pet Parent to Luna (British Shorthair)</span>
                             </div>
                         </div>
                     </div>
+                </div>
+
+                <div class="mt-14 text-center flex flex-wrap justify-center gap-3">
+                    <a href="dashboard.html" class="bg-studio-600 hover:bg-studio-700 text-white px-7 py-3 rounded-full text-sm font-bold shadow-sm transition-all">
+                        <i class="fas fa-calendar-check mr-2 rtl:ml-2 rtl:mr-0"></i>Book a Session
+                    </a>
+                    <a href="#packages" class="bg-white dark:bg-neutral-900 text-gray-800 dark:text-gray-200 hover:text-studio-600 border border-gray-200 dark:border-neutral-700 px-6 py-3 rounded-full text-sm font-semibold transition-all">
+                        <i class="fas fa-tags mr-2 rtl:ml-2 rtl:mr-0 text-studio-500"></i>Explore Packages
+                    </a>
+                    <a href="contact.html" class="bg-white dark:bg-neutral-900 text-gray-800 dark:text-gray-200 hover:text-studio-600 border border-gray-200 dark:border-neutral-700 px-6 py-3 rounded-full text-sm font-semibold transition-all">
+                        <i class="fas fa-envelope mr-2 rtl:ml-2 rtl:mr-0 text-studio-500"></i>Enquire Now
+                    </a>
                 </div>
             </div>
         </section>
 
+        <!-- Call to Action Banner (Full-Bleed Pet Photography Overlay with All 4 Core CTAs) -->
+        <section id="book" class="relative py-24 bg-neutral-950 text-white overflow-hidden">
+            <img src="https://images.unsplash.com/photo-1522276498395-f4f68f7f8454?ixlib=rb-4.0.3&auto=format&fit=crop&w=1600&q=80" alt="Happy pet parent with golden retriever" class="absolute inset-0 w-full h-full object-cover opacity-30">
+            <div class="absolute inset-0 bg-gradient-to-r from-neutral-950 via-neutral-900/90 to-neutral-950/80"></div>
+
+            <div class="relative z-10 max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+                <span class="text-studio-400 font-semibold tracking-wider uppercase text-sm mb-3 block">Limited Session Openings</span>
+                <h2 class="text-4xl md:text-6xl font-bold mb-6 tracking-tight">Ready to Capture Your Pet's Unique Story?</h2>
+                <p class="text-gray-300 text-lg md:text-xl max-w-2xl mx-auto mb-10 leading-relaxed">
+                    Our calendar fills 3–4 weeks in advance. Reserve your date today, explore our packages, or contact us for a free styling consultation.
+                </p>
+                <div class="flex flex-wrap justify-center gap-4">
+                    <!-- CTA 1: Book a Session -->
+                    <a href="dashboard.html" class="bg-studio-600 hover:bg-studio-500 text-white px-8 py-4 rounded-full font-bold text-base shadow-xl shadow-studio-600/30 transition-all hover:-translate-y-0.5 whitespace-nowrap">
+                        <i class="fas fa-calendar-check mr-2 rtl:ml-2 rtl:mr-0"></i>Book a Session
+                    </a>
+                    <!-- CTA 2: View Portfolio -->
+                    <a href="#portfolio" class="bg-white/15 hover:bg-white/25 text-white border border-white/30 px-7 py-4 rounded-full font-semibold text-base backdrop-blur-md transition-all hover:-translate-y-0.5 whitespace-nowrap">
+                        <i class="fas fa-images mr-2 rtl:ml-2 rtl:mr-0 text-studio-300"></i>View Portfolio
+                    </a>
+                    <!-- CTA 3: Explore Packages -->
+                    <a href="#packages" class="bg-neutral-900/80 hover:bg-neutral-900 text-white border border-studio-500/60 px-7 py-4 rounded-full font-semibold text-base backdrop-blur-md transition-all hover:-translate-y-0.5 whitespace-nowrap">
+                        <i class="fas fa-tags mr-2 rtl:ml-2 rtl:mr-0 text-studio-400"></i>Explore Packages
+                    </a>
+                    <!-- CTA 4: Enquire Now -->
+                    <a href="contact.html" class="bg-white/10 hover:bg-white/20 text-studio-200 hover:text-white border border-white/20 px-7 py-4 rounded-full font-semibold text-base backdrop-blur-md transition-all hover:-translate-y-0.5 whitespace-nowrap">
+                        <i class="fas fa-comment-dots mr-2 rtl:ml-2 rtl:mr-0 text-studio-400"></i>Enquire Now
+                    </a>
+                </div>
+            </div>
+        </section>
     </main>
     
-    
+    <!-- Floating Quick-Action CTA Dock (Desktop & Tablet) -->
+    <div class="fixed bottom-6 left-6 z-40 hidden md:flex items-center gap-2 p-1.5 bg-neutral-900/90 dark:bg-black/90 backdrop-blur-md rounded-full shadow-2xl border border-white/15">
+        <a href="dashboard.html" class="bg-studio-600 hover:bg-studio-500 text-white text-xs font-bold px-4 py-2.5 rounded-full transition-all flex items-center shadow">
+            <i class="fas fa-calendar-check mr-1.5 rtl:ml-1.5 rtl:mr-0"></i>Book a Session
+        </a>
+        <a href="#portfolio" class="text-gray-300 hover:text-white text-xs font-semibold px-3 py-2 transition-colors">
+            View Portfolio
+        </a>
+        <a href="#packages" class="text-gray-300 hover:text-white text-xs font-semibold px-3 py-2 transition-colors">
+            Explore Packages
+        </a>
+        <a href="contact.html" class="bg-white/10 hover:bg-white/20 text-studio-300 hover:text-white text-xs font-semibold px-3.5 py-2 rounded-full border border-white/10 transition-colors">
+            Enquire Now
+        </a>
+    </div>
+
+    <!-- Footer -->
     <footer class="bg-white dark:bg-neutral-900 text-neutral-900 dark:text-white pt-16 pb-8 border-t border-gray-100 dark:border-neutral-800 transition-colors">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="grid grid-cols-1 md:grid-cols-4 gap-12">
@@ -324,7 +1178,7 @@
                         Paws & <span class="text-studio-500 dark:text-studio-400 ml-1 rtl:mr-1 rtl:ml-0">Pose</span>
                     </a>
                     <p class="text-gray-600 dark:text-gray-400 text-sm leading-relaxed">
-                        Capturing the unique personality and soul of your beloved pets through premium studio and lifestyle photography.
+                        Capturing the unique personality, soul, and joy of your beloved companions through premium studio portraits and golden hour outdoor adventures.
                     </p>
                     <div class="flex gap-x-4">
                         <a href="#" class="text-gray-500 dark:text-gray-400 hover:text-studio-600 dark:hover:text-white transition-colors"><i class="fab fa-instagram text-xl"></i></a>
@@ -335,25 +1189,26 @@
                 <div>
                     <h3 class="text-lg font-semibold mb-4">Quick Links</h3>
                     <ul class="space-y-2">
-                        <li><a href="index.html" class="text-gray-500 dark:text-gray-400 hover:text-studio-600 dark:hover:text-white transition-colors text-sm">Home</a>
-                    </li>
+                        <li><a href="index.html" class="text-gray-500 dark:text-gray-400 hover:text-studio-600 dark:hover:text-white transition-colors text-sm">Home</a></li>
                         <li><a href="home-2.html" class="text-gray-500 dark:text-gray-400 hover:text-studio-600 dark:hover:text-white transition-colors text-sm">Editorial Home</a></li>
                         <li><a href="about.html" class="text-gray-500 dark:text-gray-400 hover:text-studio-600 dark:hover:text-white transition-colors text-sm">About Us</a></li>
                         <li><a href="blog.html" class="text-gray-500 dark:text-gray-400 hover:text-studio-600 dark:hover:text-white transition-colors text-sm">Journal</a></li>
                         <li><a href="contact.html" class="text-gray-500 dark:text-gray-400 hover:text-studio-600 dark:hover:text-white transition-colors text-sm">Contact</a></li>
+                        <li><a href="dashboard.html" class="text-gray-500 dark:text-gray-400 hover:text-studio-600 dark:hover:text-white transition-colors text-sm">Dashboard</a></li>
                     </ul>
                 </div>
                 <div>
                     <h3 class="text-lg font-semibold mb-4">Services</h3>
                     <ul class="space-y-2">
-                        <li><a href="#" class="text-gray-500 dark:text-gray-400 hover:text-studio-600 dark:hover:text-white transition-colors text-sm">Studio Sessions</a></li>
-                        <li><a href="#" class="text-gray-500 dark:text-gray-400 hover:text-studio-600 dark:hover:text-white transition-colors text-sm">Outdoor Adventures</a></li>
-                        <li><a href="#" class="text-gray-500 dark:text-gray-400 hover:text-studio-600 dark:hover:text-white transition-colors text-sm">Puppy Milestones</a></li>
-                        <li><a href="#" class="text-gray-500 dark:text-gray-400 hover:text-studio-600 dark:hover:text-white transition-colors text-sm">Fine Art Prints</a></li>
+                        <li><a href="#services" class="text-gray-500 dark:text-gray-400 hover:text-studio-600 dark:hover:text-white transition-colors text-sm">Studio Fine Art</a></li>
+                        <li><a href="#services" class="text-gray-500 dark:text-gray-400 hover:text-studio-600 dark:hover:text-white transition-colors text-sm">Outdoor Adventures</a></li>
+                        <li><a href="#services" class="text-gray-500 dark:text-gray-400 hover:text-studio-600 dark:hover:text-white transition-colors text-sm">Puppy & Kitten Milestones</a></li>
+                        <li><a href="#services" class="text-gray-500 dark:text-gray-400 hover:text-studio-600 dark:hover:text-white transition-colors text-sm">Senior Pet Tributes</a></li>
+                        <li><a href="#packages" class="text-gray-500 dark:text-gray-400 hover:text-studio-600 dark:hover:text-white transition-colors text-sm">Photography Packages</a></li>
                     </ul>
                 </div>
                 <div>
-                    <h3 class="text-lg font-semibold mb-4">Contact</h3>
+                    <h3 class="text-lg font-semibold mb-4">Contact Studio</h3>
                     <ul class="space-y-3">
                         <li class="flex items-start text-gray-600 dark:text-gray-400 text-sm">
                             <i class="fas fa-map-marker-alt mt-1 mr-3 rtl:ml-3 rtl:mr-0 text-studio-500 dark:text-studio-400"></i>
@@ -380,11 +1235,44 @@
         </div>
     </footer>
 
-    
-    <button id="back-to-top" class="hidden fixed bottom-8 right-8 z-50 bg-studio-600 hover:bg-studio-700 text-white rounded-full w-12 h-12 flex items-center justify-center shadow-lg transition-transform hover:-translate-y-1 focus:outline-none whitespace-nowrap">
+    <!-- Back to top button -->
+    <button id="back-to-top" class="hidden fixed bottom-8 right-8 z-50 bg-studio-600 hover:bg-studio-700 text-white rounded-full w-12 h-12 flex items-center justify-center shadow-lg transition-transform hover:-translate-y-1 focus:outline-none whitespace-nowrap" title="Back to top">
         <i class="fas fa-arrow-up"></i>
     </button>
+    
     <script src="script.js"></script>
+    <script>
+        // Interactive Portfolio Filtering
+        document.addEventListener('DOMContentLoaded', () => {
+            const filterButtons = document.querySelectorAll('.portfolio-filter-btn');
+            const portfolioItems = document.querySelectorAll('.portfolio-item');
 
+            if (filterButtons.length && portfolioItems.length) {
+                filterButtons.forEach(button => {
+                    button.addEventListener('click', () => {
+                        const filter = button.getAttribute('data-filter');
+
+                        // Update button styling
+                        filterButtons.forEach(btn => {
+                            btn.classList.remove('bg-studio-600', 'text-white', 'shadow-md');
+                            btn.classList.add('bg-gray-100', 'dark:bg-neutral-800', 'text-gray-700', 'dark:text-gray-300');
+                        });
+                        button.classList.add('bg-studio-600', 'text-white', 'shadow-md');
+                        button.classList.remove('bg-gray-100', 'dark:bg-neutral-800', 'text-gray-700', 'dark:text-gray-300');
+
+                        // Filter items
+                        portfolioItems.forEach(item => {
+                            const categories = item.getAttribute('data-category') || '';
+                            if (filter === 'all' || categories.includes(filter)) {
+                                item.style.display = 'block';
+                            } else {
+                                item.style.display = 'none';
+                            }
+                        });
+                    });
+                });
+            }
+        });
+    </script>
 </body>
 </html>

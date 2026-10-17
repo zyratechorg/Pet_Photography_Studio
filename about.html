@@ -37,7 +37,7 @@
     <link rel="icon" type="image/svg+xml" href="favicon.svg">
 </head>
 
-<body class="bg-white dark:bg-neutral-900 text-gray-900 dark:text-gray-100 transition-colors pt-20">
+<body class="bg-white dark:bg-neutral-900 text-gray-900 dark:text-gray-100 transition-colors pt-20 overflow-x-hidden w-full max-w-full">
 
     <header
         class="fixed w-full top-0 z-50 bg-white/90 dark:bg-neutral-900/90 backdrop-blur-md border-b border-gray-100 dark:border-neutral-800 transition-colors">
@@ -73,9 +73,8 @@
                     </button>
                     <button
                         class="rtl-toggle w-10 h-10 flex items-center justify-center text-gray-500 dark:text-gray-400 hover:text-studio-500 bg-white dark:bg-neutral-900 border border-gray-200 dark:border-neutral-700 shadow-sm hover:border-studio-300 dark:hover:border-studio-700 rounded-full font-bold text-xs transition-all focus:outline-none">RTL</button>
-                    <a href="signup.html"
-                        class="bg-studio-600 hover:bg-studio-700 text-white px-5 py-2.5 rounded-full font-medium transition-colors whitespace-nowrap">Sign
-                        Up</a>
+                    <a href="contact.html"
+                        class="bg-studio-600 hover:bg-studio-700 text-white px-5 py-2.5 rounded-full font-medium transition-colors whitespace-nowrap shadow-sm hover:shadow">Enquire Now</a>
                 </div>
                 <div class="lg:hidden flex items-center">
                     <button id="mobile-menu-btn"
@@ -102,10 +101,9 @@
                     class="block px-3 py-2 text-base font-medium text-gray-700 dark:text-gray-200 hover:bg-studio-50 hover:text-studio-600 dark:hover:bg-neutral-800 rounded-md">Contact</a>
                     <a href="dashboard.html"
                     class="block px-3 py-2 text-base font-medium text-gray-700 dark:text-gray-200 hover:bg-studio-50 hover:text-studio-600 dark:hover:bg-neutral-800 rounded-md">Dashboard</a>
+                <!-- Mobile CTAs -->
                 <div class="border-t border-gray-100 dark:border-neutral-800 pt-4 pb-2">
-                    <a href="signup.html"
-                        class="block px-3 py-2 text-base font-medium text-studio-600 dark:text-studio-400 hover:bg-studio-50 rounded-md">Sign
-                        Up</a>
+                    <a href="contact.html" class="block w-full py-3.5 text-center text-sm font-bold bg-studio-600 hover:bg-studio-700 text-white rounded-full shadow-sm transition-colors">Enquire Now</a>
                 </div>
                 <div class="flex gap-x-4 px-3 py-2">
                     <button class="theme-toggle w-auto h-10 px-4 gap-x-2 flex items-center justify-center text-gray-500 dark:text-gray-400 hover:text-studio-500 bg-white dark:bg-neutral-900 border border-gray-200 dark:border-neutral-700 shadow-sm hover:border-studio-300 dark:hover:border-studio-700 rounded-full transition-all focus:outline-none"><i class="fas fa-adjust"></i>
@@ -135,9 +133,19 @@
                         Story</span>
                     <h1 class="text-5xl md:text-6xl font-bold mb-6 text-neutral-900 dark:text-white">For the Love of
                         <br><span class="text-studio-600 dark:text-studio-400">Paws & Whiskers</span></h1>
-                    <p class="text-lg text-neutral-700 dark:text-gray-300 leading-relaxed">We believe every pet has a
+                    <p class="text-lg text-neutral-700 dark:text-gray-300 leading-relaxed mb-8">We believe every pet has a
                         unique soul that deserves to be celebrated. Our studio is dedicated to capturing the fleeting
                         moments, the goofy smiles, and the quiet affection that makes your pet family.</p>
+                    <div class="flex flex-col sm:flex-row flex-wrap gap-3.5 items-stretch sm:items-center">
+                        <a href="dashboard.html"
+                            class="w-full sm:w-auto h-14 px-7 py-3.5 inline-flex items-center justify-center bg-studio-600 hover:bg-studio-700 text-white rounded-full font-bold text-sm transition-all shadow-lg shadow-studio-500/30 whitespace-nowrap">
+                            <i class="fas fa-calendar-check mr-2 rtl:ml-2 rtl:mr-0"></i>Book a Session
+                        </a>
+                        <a href="contact.html"
+                            class="w-full sm:w-auto h-14 px-6 py-3.5 inline-flex items-center justify-center bg-white/10 dark:bg-neutral-800 text-neutral-900 dark:text-white border border-gray-200 dark:border-neutral-700 hover:border-studio-400 rounded-full font-semibold text-sm transition-all whitespace-nowrap">
+                            <i class="fas fa-comment-dots mr-2 rtl:ml-2 rtl:mr-0 text-studio-500"></i>Enquire Now
+                        </a>
+                    </div>
                 </div>
             </div>
         </section>
@@ -194,32 +202,32 @@
         <section class="py-24 bg-white dark:bg-neutral-900">
             <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
                 <h2 class="text-4xl font-bold mb-16">Our Photography Philosophy</h2>
-                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-12">
-                    <div class="space-y-4">
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8 items-stretch">
+                    <div class="space-y-4 flex flex-col h-full">
                         <div
                             class="w-20 h-20 mx-auto bg-studio-50 dark:bg-studio-900/30 rounded-full flex items-center justify-center text-studio-600 dark:text-studio-400">
                             <i class="fas fa-heart text-3xl"></i>
                         </div>
                         <h3 class="text-2xl font-semibold">Patience Above All</h3>
-                        <p class="text-gray-600 dark:text-gray-400">We work on your pet's schedule. There's no rushing.
+                        <p class="text-gray-600 dark:text-gray-400 mt-auto">We work on your pet's schedule. There's no rushing.
                             We wait for the moment they feel safe, relaxed, and ready to show their true colors.</p>
                     </div>
-                    <div class="space-y-4">
+                    <div class="space-y-4 flex flex-col h-full">
                         <div
                             class="w-20 h-20 mx-auto bg-studio-50 dark:bg-studio-900/30 rounded-full flex items-center justify-center text-studio-600 dark:text-studio-400">
                             <i class="fas fa-paint-brush text-3xl"></i>
                         </div>
                         <h3 class="text-2xl font-semibold">Artistic Intent</h3>
-                        <p class="text-gray-600 dark:text-gray-400">Every session is styled and lit with purpose. We
+                        <p class="text-gray-600 dark:text-gray-400 mt-auto">Every session is styled and lit with purpose. We
                             aren't just taking snapshots; we are creating heirloom artwork for your walls.</p>
                     </div>
-                    <div class="space-y-4">
+                    <div class="space-y-4 flex flex-col h-full">
                         <div
                             class="w-20 h-20 mx-auto bg-studio-50 dark:bg-studio-900/30 rounded-full flex items-center justify-center text-studio-600 dark:text-studio-400">
                             <i class="fas fa-paw text-3xl"></i>
                         </div>
                         <h3 class="text-2xl font-semibold">Safety First</h3>
-                        <p class="text-gray-600 dark:text-gray-400">Whether in the studio or outdoors, your pet's
+                        <p class="text-gray-600 dark:text-gray-400 mt-auto">Whether in the studio or outdoors, your pet's
                             physical and emotional safety is our absolute priority throughout the entire process.</p>
                     </div>
                 </div>

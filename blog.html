@@ -35,7 +35,7 @@
     <title>Journal - Paws & Pose | Pet Photography</title>
     <link rel="icon" type="image/svg+xml" href="favicon.svg">
 </head>
-<body class="bg-[#f9f8f6] dark:bg-neutral-900 text-gray-900 dark:text-gray-100 transition-colors pt-20">
+<body class="bg-[#f9f8f6] dark:bg-neutral-900 text-gray-900 dark:text-gray-100 transition-colors pt-20 overflow-x-hidden w-full max-w-full">
     
     <header class="fixed w-full top-0 z-50 bg-white/90 dark:bg-neutral-900/90 backdrop-blur-md border-b border-gray-100 dark:border-neutral-800 transition-colors">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -60,7 +60,7 @@
                         <i class="fas fa-sun text-lg hidden dark:block"></i>
                     </button>
                     <button class="rtl-toggle w-auto h-10 px-4 gap-x-2 flex items-center justify-center text-gray-500 dark:text-gray-400 hover:text-studio-500 bg-white dark:bg-neutral-900 border border-gray-200 dark:border-neutral-700 shadow-sm hover:border-studio-300 dark:hover:border-studio-700 rounded-full font-bold text-xs transition-all focus:outline-none">RTL</button>
-                    <a href="signup.html" class="bg-studio-600 hover:bg-studio-700 text-white px-5 py-2.5 rounded-full font-medium transition-colors whitespace-nowrap">Sign Up</a>
+                    <a href="contact.html" class="bg-studio-600 hover:bg-studio-700 text-white px-5 py-2.5 rounded-full font-semibold transition-colors whitespace-nowrap shadow-sm hover:shadow text-sm">Enquire Now</a>
                 </div>
                 <div class="lg:hidden flex items-center">
                     <button id="mobile-menu-btn" class="text-gray-600 dark:text-gray-300 hover:text-studio-500 focus:outline-none">
@@ -80,8 +80,9 @@
                 <a href="blog.html" class="block px-3 py-2 text-base font-medium text-gray-700 dark:text-gray-200 hover:bg-studio-50 hover:text-studio-600 dark:hover:bg-neutral-800 rounded-md">Blog</a>
                     <a href="contact.html" class="block px-3 py-2 text-base font-medium text-gray-700 dark:text-gray-200 hover:bg-studio-50 hover:text-studio-600 dark:hover:bg-neutral-800 rounded-md">Contact</a>
                     <a href="dashboard.html" class="block px-3 py-2 text-base font-medium text-gray-700 dark:text-gray-200 hover:bg-studio-50 hover:text-studio-600 dark:hover:bg-neutral-800 rounded-md">Dashboard</a>
+                <!-- Mobile CTAs -->
                 <div class="border-t border-gray-100 dark:border-neutral-800 pt-4 pb-2">
-                    <a href="signup.html" class="block px-3 py-2 text-base font-medium text-studio-600 dark:text-studio-400 hover:bg-studio-50 rounded-md">Sign Up</a>
+                    <a href="contact.html" class="block w-full py-3.5 text-center text-sm font-bold bg-studio-600 hover:bg-studio-700 text-white rounded-full shadow-sm transition-colors">Enquire Now</a>
                 </div>
                 <div class="flex gap-x-4 px-3 py-2">
                     <button class="theme-toggle w-auto h-10 px-4 gap-x-2 flex items-center justify-center text-gray-500 dark:text-gray-400 hover:text-studio-500 bg-white dark:bg-neutral-900 border border-gray-200 dark:border-neutral-700 shadow-sm hover:border-studio-300 dark:hover:border-studio-700 rounded-full transition-all focus:outline-none"><i class="fas fa-adjust"></i> Theme</button>
@@ -101,7 +102,11 @@
             </div>
             <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
                 <h1 class="text-5xl md:text-6xl font-serif font-bold mb-6 text-neutral-900 dark:text-white">The Pet Portrait Journal</h1>
-                <p class="text-xl text-neutral-700 dark:text-gray-300 max-w-2xl mx-auto font-medium shadow-sm">Stories from the studio, photography tips for pet parents, and behind-the-scenes magic.</p>
+                <p class="text-xl text-neutral-700 dark:text-gray-300 max-w-2xl mx-auto font-medium shadow-sm mb-8">Stories from the studio, photography tips for pet parents, and behind-the-scenes magic.</p>
+                <div class="flex flex-col sm:flex-row gap-4 justify-center items-center">
+                    <a href="dashboard.html" class="w-full sm:w-auto h-14 px-7 py-3.5 rounded-full font-bold text-center text-sm flex items-center justify-center bg-studio-600 hover:bg-studio-700 text-white shadow-lg transition-all">Book a Session</a>
+                    <a href="contact.html" class="w-full sm:w-auto h-14 px-7 py-3.5 rounded-full font-bold text-center text-sm flex items-center justify-center bg-white/90 dark:bg-neutral-800/90 text-gray-900 dark:text-white hover:bg-white dark:hover:bg-neutral-800 border border-gray-200 dark:border-neutral-700 backdrop-blur-sm transition-all">Enquire Now</a>
+                </div>
             </div>
         </section>
 
@@ -135,7 +140,7 @@
                             </div>
                         </div>
 
-                        <a href="#" class="inline-block bg-studio-900 dark:bg-white text-white dark:text-neutral-900 px-8 py-3 rounded-full font-medium hover:bg-studio-800 dark:hover:bg-gray-200 transition-colors w-max">Read the Article</a>
+                        <a href="#" class="w-full sm:w-auto h-14 px-8 py-3.5 bg-studio-900 dark:bg-white text-white dark:text-neutral-900 rounded-full font-bold text-sm hover:bg-studio-800 dark:hover:bg-gray-200 transition-colors flex items-center justify-center text-center">Read the Article</a>
                     </div>
                 </div>
             </div>
@@ -145,52 +150,58 @@
         <section class="py-16 bg-white dark:bg-neutral-900">
             <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
                 <h3 class="text-3xl font-bold mb-12">Latest Stories</h3>
-                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10">
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8 items-stretch">
                     
                     <!-- Article Card 1 -->
-                    <div class="group bg-gray-50 dark:bg-neutral-950 rounded-2xl overflow-hidden border border-gray-100 dark:border-neutral-800 hover:shadow-lg transition-all duration-300 flex flex-col">
+                    <div class="group bg-gray-50 dark:bg-neutral-950 rounded-2xl overflow-hidden border border-gray-100 dark:border-neutral-800 hover:shadow-lg transition-all duration-300 flex flex-col h-full">
                         <div class="aspect-video overflow-hidden">
                             <img src="https://images.unsplash.com/photo-1573865526739-10659fec78a5?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Cat in studio" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
                         </div>
-                        <div class="p-8 flex-1 flex flex-col">
-                            <div class="flex justify-between items-center mb-4">
-                                <span class="text-studio-600 dark:text-studio-400 text-xs font-bold uppercase">Studio Secrets</span>
-                                <span class="text-gray-400 text-xs">Oct 18, 2026</span>
+                        <div class="p-8 flex-1 flex flex-col justify-between">
+                            <div>
+                                <div class="flex justify-between items-center mb-4">
+                                    <span class="text-studio-600 dark:text-studio-400 text-xs font-bold uppercase">Studio Secrets</span>
+                                    <span class="text-gray-400 text-xs">Oct 18, 2026</span>
+                                </div>
+                                <h4 class="text-xl font-bold mb-3 group-hover:text-studio-600 dark:group-hover:text-studio-400 transition-colors md:min-h-[3.5rem] flex items-start">Lighting Techniques for Black Cats</h4>
+                                <p class="text-gray-600 dark:text-gray-400 text-sm mb-6 line-clamp-3">Photographing black fur can be challenging. Discover how we use rim lighting to capture the beautiful texture of dark-coated feline friends.</p>
                             </div>
-                            <h4 class="text-xl font-bold mb-3 group-hover:text-studio-600 dark:group-hover:text-studio-400 transition-colors">Lighting Techniques for Black Cats</h4>
-                            <p class="text-gray-600 dark:text-gray-400 text-sm mb-6 line-clamp-3">Photographing black fur can be challenging. Discover how we use rim lighting to capture the beautiful texture of dark-coated feline friends.</p>
                             <a href="#" class="text-studio-600 dark:text-studio-400 font-semibold text-sm hover:underline flex items-center mt-auto">Read More <i class="fas fa-arrow-right ml-2 rtl:mr-2 rtl:ml-0 text-xs"></i></a>
                         </div>
                     </div>
 
                     <!-- Article Card 2 -->
-                    <div class="group bg-gray-50 dark:bg-neutral-950 rounded-2xl overflow-hidden border border-gray-100 dark:border-neutral-800 hover:shadow-lg transition-all duration-300 flex flex-col">
+                    <div class="group bg-gray-50 dark:bg-neutral-950 rounded-2xl overflow-hidden border border-gray-100 dark:border-neutral-800 hover:shadow-lg transition-all duration-300 flex flex-col h-full">
                         <div class="aspect-video overflow-hidden">
                             <img src="https://images.unsplash.com/photo-1583337130417-3346a1be7dee?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Puppy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
                         </div>
-                        <div class="p-8 flex-1 flex flex-col">
-                            <div class="flex justify-between items-center mb-4">
-                                <span class="text-studio-600 dark:text-studio-400 text-xs font-bold uppercase">Client Spotlight</span>
-                                <span class="text-gray-400 text-xs">Oct 10, 2026</span>
+                        <div class="p-8 flex-1 flex flex-col justify-between">
+                            <div>
+                                <div class="flex justify-between items-center mb-4">
+                                    <span class="text-studio-600 dark:text-studio-400 text-xs font-bold uppercase">Client Spotlight</span>
+                                    <span class="text-gray-400 text-xs">Oct 10, 2026</span>
+                                </div>
+                                <h4 class="text-xl font-bold mb-3 group-hover:text-studio-600 dark:group-hover:text-studio-400 transition-colors md:min-h-[3.5rem] flex items-start">Meet Barnaby: A Rescue Story</h4>
+                                <p class="text-gray-600 dark:text-gray-400 text-sm mb-6 line-clamp-3">See the heartwarming gallery from our recent session with Barnaby, a rescue pup who found his forever home just in time for the holidays.</p>
                             </div>
-                            <h4 class="text-xl font-bold mb-3 group-hover:text-studio-600 dark:group-hover:text-studio-400 transition-colors">Meet Barnaby: A Rescue Story</h4>
-                            <p class="text-gray-600 dark:text-gray-400 text-sm mb-6 line-clamp-3">See the heartwarming gallery from our recent session with Barnaby, a rescue pup who found his forever home just in time for the holidays.</p>
                             <a href="#" class="text-studio-600 dark:text-studio-400 font-semibold text-sm hover:underline flex items-center mt-auto">Read More <i class="fas fa-arrow-right ml-2 rtl:mr-2 rtl:ml-0 text-xs"></i></a>
                         </div>
                     </div>
 
                     <!-- Article Card 3 -->
-                    <div class="group bg-gray-50 dark:bg-neutral-950 rounded-2xl overflow-hidden border border-gray-100 dark:border-neutral-800 hover:shadow-lg transition-all duration-300 flex flex-col md:col-span-2 md:w-[calc(50%-1.25rem)] md:mx-auto lg:col-span-1 lg:w-full lg:mx-0">
+                    <div class="group bg-gray-50 dark:bg-neutral-950 rounded-2xl overflow-hidden border border-gray-100 dark:border-neutral-800 hover:shadow-lg transition-all duration-300 flex flex-col h-full">
                         <div class="aspect-video overflow-hidden">
                             <img src="https://images.unsplash.com/photo-1501820488136-72669149e0d4?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Dog owners" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
                         </div>
-                        <div class="p-8 flex-1 flex flex-col">
-                            <div class="flex justify-between items-center mb-4">
-                                <span class="text-studio-600 dark:text-studio-400 text-xs font-bold uppercase">Tips & Tricks</span>
-                                <span class="text-gray-400 text-xs">Oct 02, 2026</span>
+                        <div class="p-8 flex-1 flex flex-col justify-between">
+                            <div>
+                                <div class="flex justify-between items-center mb-4">
+                                    <span class="text-studio-600 dark:text-studio-400 text-xs font-bold uppercase">Tips & Tricks</span>
+                                    <span class="text-gray-400 text-xs">Oct 02, 2026</span>
+                                </div>
+                                <h4 class="text-xl font-bold mb-3 group-hover:text-studio-600 dark:group-hover:text-studio-400 transition-colors md:min-h-[3.5rem] flex items-start">What to Wear to Your Pet's Photo Session</h4>
+                                <p class="text-gray-600 dark:text-gray-400 text-sm mb-6 line-clamp-3">Coordinating with your furry best friend doesn't have to be hard. Here are our top styling tips for pet parents.</p>
                             </div>
-                            <h4 class="text-xl font-bold mb-3 group-hover:text-studio-600 dark:group-hover:text-studio-400 transition-colors">What to Wear to Your Pet's Photo Session</h4>
-                            <p class="text-gray-600 dark:text-gray-400 text-sm mb-6 line-clamp-3">Coordinating with your furry best friend doesn't have to be hard. Here are our top styling tips for pet parents.</p>
                             <a href="#" class="text-studio-600 dark:text-studio-400 font-semibold text-sm hover:underline flex items-center mt-auto">Read More <i class="fas fa-arrow-right ml-2 rtl:mr-2 rtl:ml-0 text-xs"></i></a>
                         </div>
                     </div>
@@ -204,9 +215,9 @@
             <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
                 <h2 class="text-4xl font-bold mb-4">Join the Pack</h2>
                 <p class="text-studio-100 mb-8 text-lg">Subscribe to our newsletter for exclusive photography tips, studio updates, and seasonal mini-session announcements.</p>
-                <form class="flex flex-col sm:flex-row gap-4 justify-center">
-                    <input type="email" placeholder="Enter your email address" class="px-6 py-4 rounded-full w-full sm:w-96 text-gray-900 focus:outline-none focus:ring-2 focus:ring-white">
-                    <button type="submit" class="bg-neutral-900 hover:bg-neutral-800 text-white px-8 py-4 rounded-full font-bold transition-colors">Subscribe</button>
+                <form class="flex flex-col sm:flex-row gap-4 justify-center items-center">
+                    <input type="email" placeholder="Enter your email address" class="w-full sm:w-96 h-14 px-6 rounded-full text-gray-900 focus:outline-none focus:ring-2 focus:ring-white">
+                    <button type="submit" class="w-full sm:w-auto h-14 px-8 py-3.5 rounded-full font-bold text-sm bg-neutral-900 hover:bg-neutral-800 text-white transition-colors flex items-center justify-center">Subscribe</button>
                 </form>
             </div>
         </section>

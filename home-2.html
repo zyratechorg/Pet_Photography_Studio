@@ -37,7 +37,7 @@
     <link rel="icon" type="image/svg+xml" href="favicon.svg">
 </head>
 
-<body class="bg-[#fcfbf9] dark:bg-neutral-900 text-gray-900 dark:text-gray-100 transition-colors pt-20">
+<body class="bg-[#fcfbf9] dark:bg-neutral-900 text-gray-900 dark:text-gray-100 transition-colors pt-20 overflow-x-hidden w-full max-w-full">
 
     <header
         class="fixed w-full top-0 z-50 bg-white/90 dark:bg-neutral-900/90 backdrop-blur-md border-b border-gray-100 dark:border-neutral-800 transition-colors">
@@ -73,9 +73,8 @@
                     </button>
                     <button
                         class="rtl-toggle w-10 h-10 flex items-center justify-center text-gray-500 dark:text-gray-400 hover:text-studio-500 bg-white dark:bg-neutral-900 border border-gray-200 dark:border-neutral-700 shadow-sm hover:border-studio-300 dark:hover:border-studio-700 rounded-full font-bold text-xs transition-all focus:outline-none">RTL</button>
-                    <a href="signup.html"
-                        class="bg-studio-600 hover:bg-studio-700 text-white px-5 py-2.5 rounded-full font-medium transition-colors whitespace-nowrap">Sign
-                        Up</a>
+                    <a href="contact.html"
+                        class="bg-studio-600 hover:bg-studio-700 text-white px-5 py-2.5 rounded-full font-medium transition-colors whitespace-nowrap">Enquire Now</a>
                 </div>
                 <div class="lg:hidden flex items-center">
                     <button id="mobile-menu-btn"
@@ -102,10 +101,9 @@
                     class="block px-3 py-2 text-base font-medium text-gray-700 dark:text-gray-200 hover:bg-studio-50 hover:text-studio-600 dark:hover:bg-neutral-800 rounded-md">Contact</a>
                     <a href="dashboard.html"
                     class="block px-3 py-2 text-base font-medium text-gray-700 dark:text-gray-200 hover:bg-studio-50 hover:text-studio-600 dark:hover:bg-neutral-800 rounded-md">Dashboard</a>
+                <!-- Mobile CTAs -->
                 <div class="border-t border-gray-100 dark:border-neutral-800 pt-4 pb-2">
-                    <a href="signup.html"
-                        class="block px-3 py-2 text-base font-medium text-studio-600 dark:text-studio-400 hover:bg-studio-50 rounded-md">Sign
-                        Up</a>
+                    <a href="contact.html" class="block w-full py-3.5 text-center text-sm font-bold bg-studio-600 hover:bg-studio-700 text-white rounded-full shadow-sm transition-colors">Enquire Now</a>
                 </div>
                 <div class="flex gap-x-4 px-3 py-2">
                     <button class="theme-toggle w-auto h-10 px-4 gap-x-2 flex items-center justify-center text-gray-500 dark:text-gray-400 hover:text-studio-500 bg-white dark:bg-neutral-900 border border-gray-200 dark:border-neutral-700 shadow-sm hover:border-studio-300 dark:hover:border-studio-700 rounded-full transition-all focus:outline-none"><i class="fas fa-adjust"></i>
@@ -131,10 +129,24 @@
                         </h1>
                         <p class="text-xl text-neutral-600 dark:text-gray-400 mb-10 max-w-lg">An editorial approach to
                             pet photography, elevating your companion to a work of fine art.</p>
-                    <a href="dashboard.html"
-                            class="inline-flex items-center bg-studio-600 hover:bg-studio-700 text-white px-8 py-4 rounded-full font-semibold transition-all shadow-lg shadow-studio-500/30 whitespace-nowrap">
-                            Explore Sessions <i class="fas fa-arrow-right ml-3 rtl:mr-3 rtl:ml-0"></i>
-                        </a>
+                        <div class="flex flex-col sm:flex-row flex-wrap gap-3.5 items-stretch sm:items-center">
+                            <a href="dashboard.html"
+                                class="w-full sm:w-auto h-14 px-7 py-3.5 inline-flex items-center justify-center bg-studio-600 hover:bg-studio-700 text-white rounded-full font-bold text-sm transition-all shadow-lg shadow-studio-500/30 whitespace-nowrap">
+                                <i class="fas fa-calendar-check mr-2 rtl:ml-2 rtl:mr-0"></i>Book a Session
+                            </a>
+                            <a href="index.html#portfolio"
+                                class="w-full sm:w-auto h-14 px-6 py-3.5 inline-flex items-center justify-center bg-white dark:bg-neutral-800 text-neutral-900 dark:text-white border border-gray-200 dark:border-neutral-700 hover:border-studio-400 rounded-full font-semibold text-sm transition-all whitespace-nowrap">
+                                <i class="fas fa-images mr-2 rtl:ml-2 rtl:mr-0 text-studio-500"></i>View Portfolio
+                            </a>
+                            <a href="index.html#packages"
+                                class="w-full sm:w-auto h-14 px-6 py-3.5 inline-flex items-center justify-center bg-studio-50 dark:bg-neutral-800 text-studio-600 dark:text-studio-300 hover:bg-studio-100 rounded-full font-semibold text-sm transition-all whitespace-nowrap">
+                                <i class="fas fa-tags mr-2 rtl:ml-2 rtl:mr-0"></i>Explore Packages
+                            </a>
+                            <a href="contact.html"
+                                class="w-full sm:w-auto h-14 px-6 py-3.5 inline-flex items-center justify-center bg-white/10 text-gray-700 dark:text-gray-200 hover:text-studio-600 border border-gray-200 dark:border-neutral-700 rounded-full font-semibold text-sm transition-all whitespace-nowrap">
+                                <i class="fas fa-comment-dots mr-2 rtl:ml-2 rtl:mr-0 text-studio-500"></i>Enquire Now
+                            </a>
+                        </div>
                     </div>
                     <div class="order-1 lg:order-2 relative">
                         <div
@@ -232,8 +244,8 @@
                 <p class="text-gray-600 dark:text-gray-400 max-w-2xl mx-auto mb-16">Your pet is a masterpiece. We offer
                     a curated selection of premium archival products designed to last a lifetime.</p>
 
-                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-                    <div class="group cursor-pointer">
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8 items-stretch">
+                    <div class="group cursor-pointer flex flex-col h-full">
                         <div
                             class="overflow-hidden rounded-2xl mb-6 shadow-md border border-gray-100 dark:border-neutral-800 bg-gray-50 dark:bg-neutral-900">
                             <img src="https://images.pexels.com/photos/26605624/pexels-photo-26605624.jpeg"
@@ -241,18 +253,18 @@
                                 class="w-full h-64 object-cover opacity-90 group-hover:opacity-100 group-hover:scale-105 transition-all duration-500">
                         </div>
                         <h4 class="text-xl font-semibold mb-2">Framed Wall Art</h4>
-                        <p class="text-gray-500 text-sm">Custom framing with non-reflective museum glass.</p>
+                        <p class="text-gray-500 text-sm mt-auto">Custom framing with non-reflective museum glass.</p>
                     </div>
-                    <div class="group cursor-pointer">
+                    <div class="group cursor-pointer flex flex-col h-full">
                         <div
                             class="overflow-hidden rounded-2xl mb-6 shadow-md border border-gray-100 dark:border-neutral-800 bg-gray-50 dark:bg-neutral-900">
                             <img src="https://images.pexels.com/photos/4553504/pexels-photo-4553504.jpeg" alt="Album"
                                 class="w-full h-64 object-cover opacity-90 group-hover:opacity-100 group-hover:scale-105 transition-all duration-500">
                         </div>
                         <h4 class="text-xl font-semibold mb-2">Heirloom Albums</h4>
-                        <p class="text-gray-500 text-sm">Thick, lay-flat pages bound in premium Italian leather.</p>
+                        <p class="text-gray-500 text-sm mt-auto">Thick, lay-flat pages bound in premium Italian leather.</p>
                     </div>
-                    <div class="group cursor-pointer">
+                    <div class="group cursor-pointer flex flex-col h-full">
                         <div
                             class="overflow-hidden rounded-2xl mb-6 shadow-md border border-gray-100 dark:border-neutral-800 bg-gray-50 dark:bg-neutral-900">
                             <img src="https://images.pexels.com/photos/7442198/pexels-photo-7442198.jpeg"
@@ -260,7 +272,140 @@
                                 class="w-full h-64 object-cover opacity-90 group-hover:opacity-100 group-hover:scale-105 transition-all duration-500">
                         </div>
                         <h4 class="text-xl font-semibold mb-2">Luxury Folio Boxes</h4>
-                        <p class="text-gray-500 text-sm">A handcrafted box containing your favorite matted prints.</p>
+                        <p class="text-gray-500 text-sm mt-auto">A handcrafted box containing your favorite matted prints.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Curated Photography Packages & Editorial Commissions -->
+        <section id="packages" class="py-24 bg-studio-50/70 dark:bg-neutral-900/90 border-t border-gray-200 dark:border-neutral-800 transition-colors">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center max-w-3xl mx-auto mb-16">
+                    <span class="text-studio-600 dark:text-studio-400 font-serif italic text-lg mb-2 block tracking-wide">Private Commissions</span>
+                    <h2 class="text-4xl md:text-5xl font-serif text-neutral-900 dark:text-white mb-4">Curated Photography Packages</h2>
+                    <p class="text-gray-600 dark:text-gray-400 text-base md:text-lg font-light leading-relaxed">
+                        Bespoke fine-art portraiture tailored to your companion's distinct character. Each commission includes unhurried pacing, master hand-retouching, and museum-grade archival standards.
+                    </p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8 items-stretch mb-14">
+                    <!-- Package 1: The Minimalist Studio -->
+                    <div class="bg-white dark:bg-neutral-950 rounded-2xl p-8 sm:p-10 shadow-sm hover:shadow-xl transition-all duration-300 border border-gray-100 dark:border-neutral-800 flex flex-col group">
+                        <div class="mb-6 pb-6 border-b border-gray-100 dark:border-neutral-800">
+                            <span class="text-xs uppercase tracking-widest text-studio-600 dark:text-studio-400 font-semibold">Studio Focus</span>
+                            <h3 class="text-2xl font-serif text-neutral-900 dark:text-white mt-1">The Minimalist</h3>
+                            <p class="text-gray-500 text-xs mt-2 font-light">Fine art studio chiaroscuro for a single companion.</p>
+                        </div>
+
+                        <div class="mb-8">
+                            <span class="text-4xl font-serif font-light text-neutral-900 dark:text-white">$199</span>
+                            <span class="text-gray-400 text-xs font-light tracking-wide">/ session</span>
+                        </div>
+
+                        <ul class="space-y-3.5 text-xs text-gray-600 dark:text-gray-400 mb-8 font-light">
+                            <li class="flex items-center"><i class="fas fa-check text-studio-500 mr-2.5 rtl:ml-2.5 rtl:mr-0 text-xs"></i> 45-Minute Private Studio Shoot</li>
+                            <li class="flex items-center"><i class="fas fa-check text-studio-500 mr-2.5 rtl:ml-2.5 rtl:mr-0 text-xs"></i> 1 Companion Included</li>
+                            <li class="flex items-center"><i class="fas fa-check text-studio-500 mr-2.5 rtl:ml-2.5 rtl:mr-0 text-xs"></i> 10 Master Hand-Retouched Digitals</li>
+                            <li class="flex items-center"><i class="fas fa-check text-studio-500 mr-2.5 rtl:ml-2.5 rtl:mr-0 text-xs"></i> 2 Hand-Painted Backdrops</li>
+                            <li class="flex items-center"><i class="fas fa-check text-studio-500 mr-2.5 rtl:ml-2.5 rtl:mr-0 text-xs"></i> Private Online Proof Gallery</li>
+                        </ul>
+
+                        <div class="mt-auto space-y-2.5">
+                            <a href="dashboard.html" class="block w-full py-3.5 text-center text-xs font-bold uppercase tracking-wider bg-gray-100 dark:bg-neutral-800 hover:bg-studio-600 hover:text-white text-neutral-900 dark:text-white rounded-full transition-all">
+                                <i class="fas fa-calendar-check mr-1.5 rtl:ml-1.5 rtl:mr-0"></i>Book a Session
+                            </a>
+                            <a href="contact.html" class="block text-center text-xs text-gray-500 hover:text-studio-600 transition-colors">
+                                Enquire Now →
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Package 2: The Signature Editorial (Featured) -->
+                    <div class="bg-neutral-900 dark:bg-neutral-950 rounded-2xl p-8 sm:p-10 shadow-2xl transition-all duration-300 border-2 border-studio-500 flex flex-col text-white relative group">
+                        <div class="absolute -top-3.5 left-1/2 -translate-x-1/2 bg-studio-600 text-white text-[11px] font-bold uppercase tracking-widest px-4 py-1 rounded-full shadow-md">
+                            Most Requested
+                        </div>
+
+                        <div class="mb-6 pb-6 border-b border-neutral-800 mt-2">
+                            <span class="text-xs uppercase tracking-widest text-studio-400 font-semibold">Flagship Collection</span>
+                            <h3 class="text-2xl font-serif text-white mt-1">The Editorial Signature</h3>
+                            <p class="text-gray-400 text-xs mt-2 font-light">Versatile indoor or outdoor fine-art experience.</p>
+                        </div>
+
+                        <div class="mb-8">
+                            <span class="text-4xl font-serif font-light text-white">$349</span>
+                            <span class="text-gray-400 text-xs font-light tracking-wide">/ session</span>
+                        </div>
+
+                        <ul class="space-y-3.5 text-xs text-gray-300 mb-8 font-light">
+                            <li class="flex items-center"><i class="fas fa-check text-studio-400 mr-2.5 rtl:ml-2.5 rtl:mr-0 text-xs"></i> 90-Minute Unhurried Shoot</li>
+                            <li class="flex items-center"><i class="fas fa-check text-studio-400 mr-2.5 rtl:ml-2.5 rtl:mr-0 text-xs"></i> Studio OR Sunset Outdoor Location</li>
+                            <li class="flex items-center"><i class="fas fa-check text-studio-400 mr-2.5 rtl:ml-2.5 rtl:mr-0 text-xs"></i> Up to 2 Pets + Pet Parents</li>
+                            <li class="flex items-center"><i class="fas fa-check text-studio-400 mr-2.5 rtl:ml-2.5 rtl:mr-0 text-xs"></i> 25 Master Hand-Retouched Digitals</li>
+                            <li class="flex items-center"><i class="fas fa-check text-studio-400 mr-2.5 rtl:ml-2.5 rtl:mr-0 text-xs"></i> $100 Archival Print Credit Included</li>
+                            <li class="flex items-center"><i class="fas fa-check text-studio-400 mr-2.5 rtl:ml-2.5 rtl:mr-0 text-xs"></i> Full Fine-Art Print Rights</li>
+                        </ul>
+
+                        <div class="mt-auto space-y-2.5">
+                            <a href="dashboard.html" class="block w-full py-3.5 text-center text-xs font-bold uppercase tracking-wider bg-studio-600 hover:bg-studio-500 text-white rounded-full transition-all shadow-lg shadow-studio-600/30">
+                                <i class="fas fa-calendar-check mr-1.5 rtl:ml-1.5 rtl:mr-0"></i>Book a Session
+                            </a>
+                            <a href="contact.html" class="block text-center text-xs text-studio-300 hover:text-white transition-colors">
+                                Enquire Now →
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Package 3: The Collector's Heirloom -->
+                    <div class="bg-white dark:bg-neutral-950 rounded-2xl p-8 sm:p-10 shadow-sm hover:shadow-xl transition-all duration-300 border border-gray-100 dark:border-neutral-800 flex flex-col group">
+                        <div class="mb-6 pb-6 border-b border-gray-100 dark:border-neutral-800">
+                            <span class="text-xs uppercase tracking-widest text-studio-600 dark:text-studio-400 font-semibold">The Master Series</span>
+                            <h3 class="text-2xl font-serif text-neutral-900 dark:text-white mt-1">The Heirloom Legacy</h3>
+                            <p class="text-gray-500 text-xs mt-2 font-light">The complete archive with bespoke gallery canvas.</p>
+                        </div>
+
+                        <div class="mb-8">
+                            <span class="text-4xl font-serif font-light text-neutral-900 dark:text-white">$599</span>
+                            <span class="text-gray-400 text-xs font-light tracking-wide">/ session</span>
+                        </div>
+
+                        <ul class="space-y-3.5 text-xs text-gray-600 dark:text-gray-400 mb-8 font-light">
+                            <li class="flex items-center"><i class="fas fa-check text-studio-500 mr-2.5 rtl:ml-2.5 rtl:mr-0 text-xs"></i> 2.5-Hour Multi-Location Shoot</li>
+                            <li class="flex items-center"><i class="fas fa-check text-studio-500 mr-2.5 rtl:ml-2.5 rtl:mr-0 text-xs"></i> Both Studio & Outdoor Sunset</li>
+                            <li class="flex items-center"><i class="fas fa-check text-studio-500 mr-2.5 rtl:ml-2.5 rtl:mr-0 text-xs"></i> All Pets & Extended Family Included</li>
+                            <li class="flex items-center"><i class="fas fa-check text-studio-500 mr-2.5 rtl:ml-2.5 rtl:mr-0 text-xs"></i> Complete Digital Archive (50+ Files)</li>
+                            <li class="flex items-center"><i class="fas fa-check text-studio-500 mr-2.5 rtl:ml-2.5 rtl:mr-0 text-xs"></i> 16x20 Museum Archival Wrapped Canvas</li>
+                            <li class="flex items-center"><i class="fas fa-check text-studio-500 mr-2.5 rtl:ml-2.5 rtl:mr-0 text-xs"></i> Handcrafted Italian Linen Folio Box</li>
+                        </ul>
+
+                        <div class="mt-auto space-y-2.5">
+                            <a href="dashboard.html" class="block w-full py-3.5 text-center text-xs font-bold uppercase tracking-wider bg-gray-100 dark:bg-neutral-800 hover:bg-studio-600 hover:text-white text-neutral-900 dark:text-white rounded-full transition-all">
+                                <i class="fas fa-calendar-check mr-1.5 rtl:ml-1.5 rtl:mr-0"></i>Book a Session
+                            </a>
+                            <a href="contact.html" class="block text-center text-xs text-gray-500 hover:text-studio-600 transition-colors">
+                                Enquire Now →
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Editorial Action Strip with Core CTAs -->
+                <div class="bg-white dark:bg-neutral-950 p-8 rounded-2xl border border-gray-200 dark:border-neutral-800 flex flex-col md:flex-row items-center justify-between gap-6">
+                    <div>
+                        <h4 class="text-xl font-serif text-neutral-900 dark:text-white">Have a unique creative concept or multi-pet family?</h4>
+                        <p class="text-gray-500 text-sm font-light mt-1">We create bespoke commissions tailored to your home and aesthetic vision.</p>
+                    </div>
+                    <div class="flex flex-wrap items-center gap-3">
+                        <a href="dashboard.html" class="bg-studio-600 hover:bg-studio-700 text-white px-6 py-3 rounded-full text-xs font-bold uppercase tracking-wider transition-all shadow-sm">
+                            <i class="fas fa-calendar-check mr-1.5 rtl:ml-1.5 rtl:mr-0"></i>Book a Session
+                        </a>
+                        <a href="index.html#portfolio" class="bg-gray-100 dark:bg-neutral-800 text-neutral-900 dark:text-white hover:bg-studio-50 px-5 py-3 rounded-full text-xs font-semibold transition-all">
+                            <i class="fas fa-images mr-1.5 rtl:ml-1.5 rtl:mr-0 text-studio-500"></i>View Portfolio
+                        </a>
+                        <a href="contact.html" class="bg-transparent hover:bg-gray-50 dark:hover:bg-neutral-800 text-studio-600 dark:text-studio-400 border border-studio-500/40 px-5 py-3 rounded-full text-xs font-semibold transition-all">
+                            <i class="fas fa-comment-dots mr-1.5 rtl:ml-1.5 rtl:mr-0"></i>Enquire Now
+                        </a>
                     </div>
                 </div>
             </div>

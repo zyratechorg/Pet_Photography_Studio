@@ -35,7 +35,7 @@
     <title>Contact Us - Paws & Pose | Pet Photography</title>
     <link rel="icon" type="image/svg+xml" href="favicon.svg">
 </head>
-<body class="bg-white dark:bg-neutral-900 text-gray-900 dark:text-gray-100 transition-colors pt-20">
+<body class="bg-white dark:bg-neutral-900 text-gray-900 dark:text-gray-100 transition-colors pt-20 overflow-x-hidden w-full max-w-full">
     
     <header class="fixed w-full top-0 z-50 bg-white/90 dark:bg-neutral-900/90 backdrop-blur-md border-b border-gray-100 dark:border-neutral-800 transition-colors">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -60,7 +60,7 @@
                         <i class="fas fa-sun text-lg hidden dark:block"></i>
                     </button>
                     <button class="rtl-toggle w-auto h-10 px-4 gap-x-2 flex items-center justify-center text-gray-500 dark:text-gray-400 hover:text-studio-500 bg-white dark:bg-neutral-900 border border-gray-200 dark:border-neutral-700 shadow-sm hover:border-studio-300 dark:hover:border-studio-700 rounded-full font-bold text-xs transition-all focus:outline-none">RTL</button>
-                    <a href="signup.html" class="bg-studio-600 hover:bg-studio-700 text-white px-5 py-2.5 rounded-full font-medium transition-colors whitespace-nowrap">Sign Up</a>
+                    <a href="#contact-form" class="bg-studio-600 hover:bg-studio-700 text-white px-5 py-2.5 rounded-full font-semibold transition-colors whitespace-nowrap shadow-sm hover:shadow text-sm">Enquire Now</a>
                 </div>
                 <div class="lg:hidden flex items-center">
                     <button id="mobile-menu-btn" class="text-gray-600 dark:text-gray-300 hover:text-studio-500 focus:outline-none">
@@ -80,8 +80,9 @@
                 <a href="blog.html" class="block px-3 py-2 text-base font-medium text-gray-700 dark:text-gray-200 hover:bg-studio-50 hover:text-studio-600 dark:hover:bg-neutral-800 rounded-md">Blog</a>
                     <a href="contact.html" class="block px-3 py-2 text-base font-medium text-gray-700 dark:text-gray-200 hover:bg-studio-50 hover:text-studio-600 dark:hover:bg-neutral-800 rounded-md">Contact</a>
                     <a href="dashboard.html" class="block px-3 py-2 text-base font-medium text-gray-700 dark:text-gray-200 hover:bg-studio-50 hover:text-studio-600 dark:hover:bg-neutral-800 rounded-md">Dashboard</a>
+                <!-- Mobile CTAs -->
                 <div class="border-t border-gray-100 dark:border-neutral-800 pt-4 pb-2">
-                    <a href="signup.html" class="block px-3 py-2 text-base font-medium text-studio-600 dark:text-studio-400 hover:bg-studio-50 rounded-md">Sign Up</a>
+                    <a href="#contact-form" class="block w-full py-3.5 text-center text-sm font-bold bg-studio-600 hover:bg-studio-700 text-white rounded-full shadow-sm transition-colors">Enquire Now</a>
                 </div>
                 <div class="flex gap-x-4 px-3 py-2">
                     <button class="theme-toggle w-auto h-10 px-4 gap-x-2 flex items-center justify-center text-gray-500 dark:text-gray-400 hover:text-studio-500 bg-white dark:bg-neutral-900 border border-gray-200 dark:border-neutral-700 shadow-sm hover:border-studio-300 dark:hover:border-studio-700 rounded-full transition-all focus:outline-none"><i class="fas fa-adjust"></i> Theme</button>
@@ -101,7 +102,11 @@
             </div>
             <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10">
                 <h1 class="text-5xl md:text-6xl font-bold mb-6 text-neutral-900 dark:text-white">Let's Photograph Your Pet</h1>
-                <p class="text-xl text-neutral-700 dark:text-gray-300 max-w-2xl mx-auto font-medium shadow-sm">We'd love to hear about your furry best friend and discuss how we can create beautiful artwork together.</p>
+                <p class="text-xl text-neutral-700 dark:text-gray-300 max-w-2xl mx-auto font-medium shadow-sm mb-8">We'd love to hear about your furry best friend and discuss how we can create beautiful artwork together.</p>
+                <div class="flex flex-col sm:flex-row gap-4 justify-center items-center">
+                    <a href="#contact-form" class="w-full sm:w-auto h-14 px-7 py-3.5 rounded-full font-bold text-center text-sm flex items-center justify-center bg-studio-600 hover:bg-studio-700 text-white shadow-lg transition-all">Send an Enquiry</a>
+                    <a href="tel:+15551234567" class="w-full sm:w-auto h-14 px-7 py-3.5 rounded-full font-bold text-center text-sm flex items-center justify-center bg-white/90 dark:bg-neutral-800/90 text-gray-900 dark:text-white hover:bg-white dark:hover:bg-neutral-800 border border-gray-200 dark:border-neutral-700 backdrop-blur-sm transition-all"><i class="fas fa-phone mr-2 rtl:ml-2 rtl:mr-0"></i> Call Us Directly</a>
+                </div>
             </div>
         </section>
 
@@ -153,7 +158,7 @@
                                 <label class="block text-sm font-medium mb-2">Message *</label>
                                 <textarea rows="4" required placeholder="Tell us a little bit about your pet's personality..." class="w-full px-4 py-3 rounded-xl border border-gray-300 dark:border-neutral-700 bg-gray-50 dark:bg-neutral-900 focus:outline-none focus:ring-2 focus:ring-studio-500"></textarea>
                             </div>
-                            <button type="submit" class="w-full bg-studio-600 hover:bg-studio-700 text-white font-bold py-4 rounded-xl transition-colors shadow-lg whitespace-nowrap">Submit Enquiry</button>
+                            <button type="submit" class="w-full h-14 px-8 py-3.5 bg-studio-600 hover:bg-studio-700 text-white font-bold rounded-full text-sm transition-colors shadow-lg flex items-center justify-center whitespace-nowrap">Submit Enquiry</button>
                         </form>
                     </div>
 
